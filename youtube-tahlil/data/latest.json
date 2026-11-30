@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-11-30",
- "yangilandi": "2026-11-30T02:01:42.548Z",
+ "yangilandi": "2026-11-30T02:55:42.366Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -14,8 +14,8 @@
      "id": "oPuIQALT9t8",
      "sarlavha": "땅속 2,900km에서 체중계에 올라가면 76kg?",
      "korishlar": 1098,
-     "yoshi_kun": 0.7,
-     "tezlik": 3.46,
+     "yoshi_kun": 0.8,
+     "tezlik": 3.4,
      "shorts": true
     },
     {
@@ -23,31 +23,31 @@
      "sarlavha": "땅속 410km에 바다 하나가 더 있다고요?",
      "korishlar": 1127,
      "yoshi_kun": 1,
-     "tezlik": 3.16,
-     "shorts": true
-    },
-    {
-     "id": "eWiuxuHPcZg",
-     "sarlavha": "결혼반지 다이아몬드, 사실 땅속 150km에서 왔습니다",
-     "korishlar": 933,
-     "yoshi_kun": 0.7,
-     "tezlik": 2.94,
+     "tezlik": 3.12,
      "shorts": true
     },
     {
      "id": "XjDW0uoCLYI",
      "sarlavha": "세계에서 제일 깊은 구멍, 입구가 라면 냄비 크기?",
      "korishlar": 1121,
-     "yoshi_kun": 1.1,
-     "tezlik": 2.93,
+     "yoshi_kun": 1.2,
+     "tezlik": 2.9,
+     "shorts": true
+    },
+    {
+     "id": "eWiuxuHPcZg",
+     "sarlavha": "결혼반지 다이아몬드, 사실 땅속 150km에서 왔습니다",
+     "korishlar": 933,
+     "yoshi_kun": 0.8,
+     "tezlik": 2.89,
      "shorts": true
     },
     {
      "id": "XwJk_XJKqSM",
      "sarlavha": "지구 한가운데서 체중계에 올라가면 0kg입니다",
      "korishlar": 1082,
-     "yoshi_kun": 1.1,
-     "tezlik": 2.83,
+     "yoshi_kun": 1.2,
+     "tezlik": 2.8,
      "shorts": true
     },
     {
@@ -55,15 +55,15 @@
      "sarlavha": "조선소도 없이 지폐 한 장으로 배를 판 남자",
      "korishlar": 1246,
      "yoshi_kun": 2.7,
-     "tezlik": 2.33,
+     "tezlik": 2.32,
      "shorts": false
     },
     {
      "id": "syuzhBSn4us",
      "sarlavha": "여의도 도로 밑에서 나온 기록 없는 비밀방",
      "korishlar": 1184,
-     "yoshi_kun": 3.6,
-     "tezlik": 1.95,
+     "yoshi_kun": 3.7,
+     "tezlik": 1.94,
      "shorts": false
     },
     {
@@ -94,7 +94,7 @@
      "id": "yVWr6C3fGiA",
      "sarlavha": "젠슨 황 없는 엔비디아, 첫 성적표는 사상 최대 #shorts",
      "korishlar": 1132,
-     "yoshi_kun": 8.7,
+     "yoshi_kun": 8.8,
      "tezlik": 1.31,
      "shorts": true
     },
@@ -127,7 +127,7 @@
      "id": "SwAN1wD4LPU",
      "sarlavha": "Activ -- Sunlit Echoes | Relaxing Summer Chill Music",
      "korishlar": 125,
-     "yoshi_kun": 24.5,
+     "yoshi_kun": 24.6,
      "tezlik": 1.06,
      "shorts": false
     },
@@ -143,7 +143,7 @@
      "id": "obXCRjXPpQ0",
      "sarlavha": "Activ -- Echoes in the Dark | Sunset Pier & Ocean Waves Music Video",
      "korishlar": 41,
-     "yoshi_kun": 25.5,
+     "yoshi_kun": 25.6,
      "tezlik": 0.34,
      "shorts": false
     },
@@ -159,7 +159,7 @@
      "id": "U5qJuFEosSM",
      "sarlavha": "Activ -- Glow (Original Mix) | Deep House & Chill Pop",
      "korishlar": 12,
-     "yoshi_kun": 26.5,
+     "yoshi_kun": 26.6,
      "tezlik": 0.1,
      "shorts": false
     },
@@ -167,7 +167,7 @@
      "id": "oBysX8PxGdg",
      "sarlavha": "Activ -- Fuego Lento | Sunset Chill Beach Music",
      "korishlar": 10,
-     "yoshi_kun": 23.5,
+     "yoshi_kun": 23.6,
      "tezlik": 0.09,
      "shorts": false
     },
@@ -175,7 +175,7 @@
      "id": "D62sO1Z9AQM",
      "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
      "korishlar": 3,
-     "yoshi_kun": 8.4,
+     "yoshi_kun": 8.5,
      "tezlik": 0.04,
      "shorts": false
     },
@@ -256,7 +256,7 @@
     {
      "id": "GNM9q62lPlg",
      "sarlavha": "Hot Wheels & Monster Jam TRANSFORMERS Monster Trucks Racing on a Transforming Track",
-     "korishlar": 137342,
+     "korishlar": 137506,
      "yoshi_kun": 9.6,
      "tezlik": 1.49,
      "shorts": false
@@ -264,9 +264,9 @@
     {
      "id": "lm9iqdrOGxg",
      "sarlavha": "Monster Jam & Hot Wheels Monster Trucks 💦 WET & WILD Water Racing! COMPILATION",
-     "korishlar": 65023,
+     "korishlar": 65528,
      "yoshi_kun": 2.6,
-     "tezlik": 1.19,
+     "tezlik": 1.2,
      "shorts": false
     }
    ]
@@ -278,7 +278,7 @@
     {
      "id": "il2WjfDGhKg",
      "sarlavha": "Raq baby - Okay (Official Audio)",
-     "korishlar": 47617,
+     "korishlar": 48289,
      "yoshi_kun": 2.9,
      "tezlik": 3.12,
      "shorts": false
@@ -286,15 +286,15 @@
     {
      "id": "m-wTzasEtKA",
      "sarlavha": "Raq baby - Kani Gitter (Official Audio)",
-     "korishlar": 31362,
+     "korishlar": 31919,
      "yoshi_kun": 2.9,
-     "tezlik": 2.05,
+     "tezlik": 2.06,
      "shorts": false
     },
     {
      "id": "gCE4ToTl9eI",
      "sarlavha": "Raq baby - Slugs (Official Audio)",
-     "korishlar": 28064,
+     "korishlar": 28494,
      "yoshi_kun": 2.9,
      "tezlik": 1.84,
      "shorts": false
@@ -302,15 +302,15 @@
     {
      "id": "ak1OZWq2CIE",
      "sarlavha": "Raq baby - Russia (Official Audio)",
-     "korishlar": 27705,
+     "korishlar": 28127,
      "yoshi_kun": 2.9,
-     "tezlik": 1.81,
+     "tezlik": 1.82,
      "shorts": false
     },
     {
      "id": "ZM_TjEihn8I",
      "sarlavha": "Raq baby - What u gettin at (Official Audio)",
-     "korishlar": 18813,
+     "korishlar": 19093,
      "yoshi_kun": 2.9,
      "tezlik": 1.23,
      "shorts": false
@@ -318,7 +318,7 @@
     {
      "id": "-9DckR5jgeU",
      "sarlavha": "Raq baby - Biggest Dumper (Official Audio)",
-     "korishlar": 18693,
+     "korishlar": 18919,
      "yoshi_kun": 2.9,
      "tezlik": 1.22,
      "shorts": false
@@ -326,17 +326,17 @@
     {
      "id": "3FO9iLfXBRU",
      "sarlavha": "Raq baby - FYPM (Official Audio)",
-     "korishlar": 18224,
+     "korishlar": 18535,
      "yoshi_kun": 2.9,
-     "tezlik": 1.19,
+     "tezlik": 1.2,
      "shorts": false
     },
     {
      "id": "HbF3fzTHumQ",
      "sarlavha": "Raq baby - Money Calling (Official Audio)",
-     "korishlar": 16442,
+     "korishlar": 16652,
      "yoshi_kun": 2.9,
-     "tezlik": 1.08,
+     "tezlik": 1.07,
      "shorts": false
     }
    ]
@@ -348,15 +348,15 @@
     {
      "id": "wU613pWdvEY",
      "sarlavha": "Every. Last. Grain.",
-     "korishlar": 1271050,
+     "korishlar": 1278339,
      "yoshi_kun": 3,
-     "tezlik": 5.97,
+     "tezlik": 5.98,
      "shorts": false
     },
     {
      "id": "rT-VFht2WIw",
      "sarlavha": "I Drank The Entire Ocean",
-     "korishlar": 261921,
+     "korishlar": 264132,
      "yoshi_kun": 2,
      "tezlik": 1.45,
      "shorts": false
@@ -364,7 +364,7 @@
     {
      "id": "HHBskgWxKkk",
      "sarlavha": "The full game is finally here",
-     "korishlar": 386545,
+     "korishlar": 387491,
      "yoshi_kun": 6,
      "tezlik": 1.37,
      "shorts": false
@@ -372,7 +372,7 @@
     {
      "id": "jA7tvHX3Rh8",
      "sarlavha": "I Had To Cut Every Piece Of Grass",
-     "korishlar": 289730,
+     "korishlar": 290738,
      "yoshi_kun": 4,
      "tezlik": 1.21,
      "shorts": false
@@ -380,7 +380,7 @@
     {
      "id": "s2a1b7AaNm8",
      "sarlavha": "I Cut Down 10,000 Pieces Of Bamboo And Regret Nothing",
-     "korishlar": 409268,
+     "korishlar": 409474,
      "yoshi_kun": 10,
      "tezlik": 1.18,
      "shorts": false
@@ -388,7 +388,7 @@
     {
      "id": "UyYkrI_tYtg",
      "sarlavha": "Move The Mountain With A Spoon",
-     "korishlar": 150060,
+     "korishlar": 152727,
      "yoshi_kun": 1,
      "tezlik": 1.11,
      "shorts": false
@@ -396,7 +396,7 @@
     {
      "id": "diDJQUpkAcg",
      "sarlavha": "I Literally Mined An Entire Asteroid To Save Earth",
-     "korishlar": 320418,
+     "korishlar": 321292,
      "yoshi_kun": 7,
      "tezlik": 1.07,
      "shorts": false
@@ -404,7 +404,7 @@
     {
      "id": "E_PEvl0S47M",
      "sarlavha": "I Chopped Down An Impossibly Big Tree",
-     "korishlar": 401183,
+     "korishlar": 401340,
      "yoshi_kun": 14,
      "tezlik": 1.01,
      "shorts": false
