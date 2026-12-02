@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-12-03",
- "yangilandi": "2026-12-02T16:16:19.721Z",
+ "yangilandi": "2026-12-02T17:00:17.135Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -13,9 +13,9 @@
     {
      "id": "iENfGyCqK9U",
      "sarlavha": "성심당은 이 배에서 시작됐습니다… 찐빵 300개, 100개는 나눔",
-     "korishlar": 878,
+     "korishlar": 895,
      "yoshi_kun": 0.4,
-     "tezlik": 2.9,
+     "tezlik": 2.88,
      "shorts": true
     },
     {
@@ -23,7 +23,7 @@
      "sarlavha": "정원 12명 배에 1만 4천 명이 탔습니다… 사흘 뒤 벌어진 일",
      "korishlar": 1002,
      "yoshi_kun": 1.2,
-     "tezlik": 2.18,
+     "tezlik": 2.16,
      "shorts": true
     },
     {
@@ -39,14 +39,14 @@
      "sarlavha": "땅속 410km에 바다 하나가 더 있다고요?",
      "korishlar": 1129,
      "yoshi_kun": 3.6,
-     "tezlik": 1.59,
+     "tezlik": 1.58,
      "shorts": true
     },
     {
      "id": "XjDW0uoCLYI",
      "sarlavha": "세계에서 제일 깊은 구멍, 입구가 라면 냄비 크기?",
      "korishlar": 1122,
-     "yoshi_kun": 3.7,
+     "yoshi_kun": 3.8,
      "tezlik": 1.54,
      "shorts": true
     },
@@ -62,7 +62,7 @@
      "id": "XwJk_XJKqSM",
      "sarlavha": "지구 한가운데서 체중계에 올라가면 0kg입니다",
      "korishlar": 1086,
-     "yoshi_kun": 3.7,
+     "yoshi_kun": 3.8,
      "tezlik": 1.49,
      "shorts": true
     },
@@ -71,14 +71,14 @@
      "sarlavha": "결혼반지 다이아몬드, 사실 땅속 150km에서 왔습니다",
      "korishlar": 1024,
      "yoshi_kun": 3.3,
-     "tezlik": 1.48,
+     "tezlik": 1.47,
      "shorts": true
     },
     {
      "id": "syuzhBSn4us",
      "sarlavha": "여의도 도로 밑에서 나온 기록 없는 비밀방",
      "korishlar": 1185,
-     "yoshi_kun": 6.2,
+     "yoshi_kun": 6.3,
      "tezlik": 1.33,
      "shorts": false
     },
@@ -118,32 +118,32 @@
     {
      "id": "_qAkFazVW4s",
      "sarlavha": "Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes",
-     "korishlar": 904,
+     "korishlar": 902,
      "yoshi_kun": 21.3,
-     "tezlik": 8.72,
+     "tezlik": 8.7,
      "shorts": false
     },
     {
      "id": "SwAN1wD4LPU",
      "sarlavha": "Activ -- Sunlit Echoes | Relaxing Summer Chill Music",
      "korishlar": 125,
-     "yoshi_kun": 27.1,
+     "yoshi_kun": 27.2,
      "tezlik": 1.09,
      "shorts": false
     },
     {
      "id": "y6DuxeJpRuc",
      "sarlavha": "Activ -- Muse | Deep House & Tropical Chill Vibes",
-     "korishlar": 76,
+     "korishlar": 75,
      "yoshi_kun": 18.2,
-     "tezlik": 0.78,
+     "tezlik": 0.77,
      "shorts": false
     },
     {
      "id": "obXCRjXPpQ0",
      "sarlavha": "Activ -- Echoes in the Dark | Sunset Pier & Ocean Waves Music Video",
      "korishlar": 41,
-     "yoshi_kun": 28.1,
+     "yoshi_kun": 28.2,
      "tezlik": 0.35,
      "shorts": false
     },
@@ -151,7 +151,7 @@
      "id": "U5qJuFEosSM",
      "sarlavha": "Activ -- Glow (Original Mix) | Deep House & Chill Pop",
      "korishlar": 12,
-     "yoshi_kun": 29.1,
+     "yoshi_kun": 29.2,
      "tezlik": 0.1,
      "shorts": false
     },
@@ -159,7 +159,7 @@
      "id": "oBysX8PxGdg",
      "sarlavha": "Activ -- Fuego Lento | Sunset Chill Beach Music",
      "korishlar": 10,
-     "yoshi_kun": 26.1,
+     "yoshi_kun": 26.2,
      "tezlik": 0.09,
      "shorts": false
     },
@@ -175,7 +175,7 @@
      "id": "D62sO1Z9AQM",
      "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
      "korishlar": 3,
-     "yoshi_kun": 11,
+     "yoshi_kun": 11.1,
      "tezlik": 0.04,
      "shorts": false
     }
@@ -210,28 +210,28 @@
  "raqiblar": [
   {
    "nom": "부자탐정",
-   "obunachi": 12,
+   "obunachi": 11,
    "videolar_14kun": [
     {
      "id": "PPjHaH7gaZI",
      "sarlavha": "소 판 돈 훔쳐 가출한 소년, 66년 뒤 소 1001마리로 갚다",
      "korishlar": 1089,
      "yoshi_kun": 0.3,
-     "tezlik": 4.48,
+     "tezlik": 4.29,
      "shorts": true
     },
     {
      "id": "WMYBlYfjKCw",
      "sarlavha": "바다를 배 한 척으로 막아버린 정주영 회장 (정주영 공법)",
-     "korishlar": 1177,
+     "korishlar": 1178,
      "yoshi_kun": 1.3,
-     "tezlik": 2.58,
+     "tezlik": 2.56,
      "shorts": true
     },
     {
      "id": "zK-_EmAX2YI",
      "sarlavha": "조선소도 없이 배를 판 남자, 정주영의 500원 지폐 한 장",
-     "korishlar": 1194,
+     "korishlar": 1196,
      "yoshi_kun": 2.3,
      "tezlik": 2.07,
      "shorts": true
@@ -239,7 +239,7 @@
     {
      "id": "nsbs6SIalKs",
      "sarlavha": "현대 정주영 회장이 빈대한테 배운 성공 비결",
-     "korishlar": 1242,
+     "korishlar": 1243,
      "yoshi_kun": 3.3,
      "tezlik": 1.86,
      "shorts": true
@@ -247,9 +247,17 @@
     {
      "id": "uwidse1MGSs",
      "sarlavha": "소 판 돈 70전 들고 가출한 열아홉 소년, 500원 지폐 한 장으로 조선소를 짓다 | 정주영 일대기 1편",
-     "korishlar": 92,
+     "korishlar": 94,
      "yoshi_kun": 3.3,
      "tezlik": 0.14,
+     "shorts": false
+    },
+    {
+     "id": "6taSNxgNakk",
+     "sarlavha": "고철 유조선으로 바다를 막고, 소 1,001마리로 휴전선을 넘다 | 정주영 일대기 2편",
+     "korishlar": 25,
+     "yoshi_kun": 2.5,
+     "tezlik": 0.04,
      "shorts": false
     },
     {
@@ -261,18 +269,10 @@
      "shorts": false
     },
     {
-     "id": "6taSNxgNakk",
-     "sarlavha": "고철 유조선으로 바다를 막고, 소 1,001마리로 휴전선을 넘다 | 정주영 일대기 2편",
-     "korishlar": 23,
-     "yoshi_kun": 2.5,
-     "tezlik": 0.04,
-     "shorts": false
-    },
-    {
      "id": "pYgmDIUMaBY",
      "sarlavha": "일흔넷에 \"반도체를 하겠다\"…일본이 20년 걸린다던 길을 6개월 만에 | 이병철 일대기 2편",
-     "korishlar": 5,
-     "yoshi_kun": 0.5,
+     "korishlar": 6,
+     "yoshi_kun": 0.6,
      "tezlik": 0.02,
      "shorts": false
     }
@@ -283,18 +283,26 @@
    "obunachi": 2880,
    "videolar_14kun": [
     {
+     "id": "kqD1m3CNaww",
+     "sarlavha": "Thanking God for life. I'm one of the blessed ones. #spiritualwarrior #journey #god #faith",
+     "korishlar": 1151,
+     "yoshi_kun": 0.3,
+     "tezlik": 23.49,
+     "shorts": true
+    },
+    {
      "id": "VZ3pO4zHbQg",
      "sarlavha": "I'm still standing. Thank you, Jesus! #believe #life #live #faith #love #jesusstrong",
      "korishlar": 895,
      "yoshi_kun": 0.5,
-     "tezlik": 14.35,
+     "tezlik": 14.04,
      "shorts": true
     },
     {
      "id": "0_j8_3AF5rc",
      "sarlavha": "My God is the greatest!! #supreme #ruler #awesome #believe #love",
      "korishlar": 828,
-     "yoshi_kun": 4.5,
+     "yoshi_kun": 4.6,
      "tezlik": 5.43,
      "shorts": true
     },
@@ -303,7 +311,7 @@
      "sarlavha": "The greatest sacrifice of all. #jesus #faith #father #honor",
      "korishlar": 454,
      "yoshi_kun": 1.5,
-     "tezlik": 4.67,
+     "tezlik": 4.64,
      "shorts": true
     },
     {
@@ -311,7 +319,7 @@
      "sarlavha": "God is Omnipresent. #knock #ask #faith #seek #believe #life",
      "korishlar": 292,
      "yoshi_kun": 1,
-     "tezlik": 3.51,
+     "tezlik": 3.48,
      "shorts": false
     },
     {
@@ -327,7 +335,7 @@
      "sarlavha": "This is how I fight my battles, #prayer #faith #believe #godsstrength",
      "korishlar": 216,
      "yoshi_kun": 1.7,
-     "tezlik": 2.11,
+     "tezlik": 2.1,
      "shorts": true
     },
     {
@@ -337,14 +345,6 @@
      "yoshi_kun": 7.4,
      "tezlik": 1.62,
      "shorts": false
-    },
-    {
-     "id": "4J0nVL-Dn9I",
-     "sarlavha": "I'm having a cold glass of mauby with crackers, ham and hot sauce.. #food #tasty #latenight #yum",
-     "korishlar": 223,
-     "yoshi_kun": 4.4,
-     "tezlik": 1.48,
-     "shorts": true
     }
    ]
   },
@@ -370,15 +370,15 @@
     {
      "id": "wU613pWdvEY",
      "sarlavha": "Every. Last. Grain.",
-     "korishlar": 1568630,
+     "korishlar": 1569978,
      "yoshi_kun": 5.6,
-     "tezlik": 5.85,
+     "tezlik": 5.84,
      "shorts": false
     },
     {
      "id": "87BIVPpUhLg",
      "sarlavha": "This Is A Game About Punching Walls For Money",
-     "korishlar": 360042,
+     "korishlar": 361084,
      "yoshi_kun": 2.6,
      "tezlik": 1.83,
      "shorts": false
@@ -386,7 +386,7 @@
     {
      "id": "rT-VFht2WIw",
      "sarlavha": "I Drank The Entire Ocean",
-     "korishlar": 347617,
+     "korishlar": 348074,
      "yoshi_kun": 4.6,
      "tezlik": 1.4,
      "shorts": false
@@ -394,7 +394,7 @@
     {
      "id": "HHBskgWxKkk",
      "sarlavha": "The full game is finally here",
-     "korishlar": 417822,
+     "korishlar": 417950,
      "yoshi_kun": 8.6,
      "tezlik": 1.31,
      "shorts": false
@@ -402,7 +402,7 @@
     {
      "id": "jA7tvHX3Rh8",
      "sarlavha": "I Had To Cut Every Piece Of Grass",
-     "korishlar": 351431,
+     "korishlar": 351889,
      "yoshi_kun": 6.6,
      "tezlik": 1.23,
      "shorts": false
@@ -410,7 +410,7 @@
     {
      "id": "s2a1b7AaNm8",
      "sarlavha": "I Cut Down 10,000 Bamboo So You Can Sleep",
-     "korishlar": 426098,
+     "korishlar": 426232,
      "yoshi_kun": 12.6,
      "tezlik": 1.15,
      "shorts": false
@@ -418,7 +418,7 @@
     {
      "id": "gtwGLTDfUzA",
      "sarlavha": "This new Tower Defense game is incredible",
-     "korishlar": 177711,
+     "korishlar": 178544,
      "yoshi_kun": 1.6,
      "tezlik": 1.1,
      "shorts": false
@@ -426,7 +426,7 @@
     {
      "id": "diDJQUpkAcg",
      "sarlavha": "I Literally Mined An Entire Asteroid To Save Earth",
-     "korishlar": 352739,
+     "korishlar": 352906,
      "yoshi_kun": 9.6,
      "tezlik": 1.06,
      "shorts": false
@@ -458,9 +458,9 @@
   "• 한국의 어제와 오늘: Shorts uzun videolardan 2.6× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
   "• ActivMusic: eng kuchlisi «ACTIV --  Cold Glass Sight» (126.4×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• Vortex World: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
-  "🔑 Raqiblarda ko'tarilayotgan so'zlar: believe, faith, life, jesus, love, greatest",
-  "📐 Viral 13 ta videoda: 2 tasida raqam, 0 tasida savol, 8 tasi Shorts; sarlavha o'rtacha 53 belgi",
-  "💡 G'oya: «I'm still standing. Thank you, Jesus! #believe #life #live #faith #love #jesusstrong» (@vision-246, 14.3×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «Every. Last. Grain.» (DangerouslyFunny, 5.8×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "🔑 Raqiblarda ko'tarilayotgan so'zlar: faith, life, believe, jesus, love, greatest",
+  "📐 Viral 14 ta videoda: 2 tasida raqam, 0 tasida savol, 9 tasi Shorts; sarlavha o'rtacha 55 belgi",
+  "💡 G'oya: «Thanking God for life. I'm one of the blessed ones. #spiritualwarrior #journey #god #faith» (@vision-246, 23.5×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «I'm still standing. Thank you, Jesus! #believe #life #live #faith #love #jesusstrong» (@vision-246, 14.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
