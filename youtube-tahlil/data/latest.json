@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-12-04",
- "yangilandi": "2026-12-03T20:36:09.846Z",
+ "yangilandi": "2026-12-03T21:10:07.829Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -15,7 +15,7 @@
      "sarlavha": "성심당은 이 배에서 시작됐습니다… 찐빵 300개, 100개는 나눔",
      "korishlar": 1006,
      "yoshi_kun": 1.6,
-     "tezlik": 2.13,
+     "tezlik": 2.12,
      "shorts": true
     },
     {
@@ -23,14 +23,14 @@
      "sarlavha": "정원 12명 배에 1만 4천 명이 탔습니다… 사흘 뒤 벌어진 일",
      "korishlar": 1005,
      "yoshi_kun": 2.4,
-     "tezlik": 1.82,
+     "tezlik": 1.81,
      "shorts": true
     },
     {
      "id": "Hjukas1XRl8",
      "sarlavha": "땅속 410km에 바다 하나가 더 있다고요?",
      "korishlar": 1133,
-     "yoshi_kun": 4.7,
+     "yoshi_kun": 4.8,
      "tezlik": 1.55,
      "shorts": true
     },
@@ -46,7 +46,7 @@
      "id": "dxD1J6kSMp8",
      "sarlavha": "조선소도 없이 지폐 한 장으로 배를 판 남자",
      "korishlar": 1249,
-     "yoshi_kun": 6.4,
+     "yoshi_kun": 6.5,
      "tezlik": 1.51,
      "shorts": false
     },
@@ -102,8 +102,8 @@
      "id": "V_PPAtBsf6Q",
      "sarlavha": "5억 년 전 공기를 마시면 어떻게 될까? 😱 #shorts",
      "korishlar": 1025,
-     "yoshi_kun": 9.4,
-     "tezlik": 1.07,
+     "yoshi_kun": 9.5,
+     "tezlik": 1.06,
      "shorts": true
     }
    ]
@@ -120,7 +120,7 @@
      "sarlavha": "Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes",
      "korishlar": 908,
      "yoshi_kun": 22.5,
-     "tezlik": 8.64,
+     "tezlik": 8.63,
      "shorts": false
     },
     {
@@ -159,7 +159,7 @@
      "id": "i0Xh_eXN4FE",
      "sarlavha": "Activ  --  Twende — Energetic Afro House & Tribal Percussion Mix",
      "korishlar": 3,
-     "yoshi_kun": 4.9,
+     "yoshi_kun": 5,
      "tezlik": 0.05,
      "shorts": false
     },
@@ -184,7 +184,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 0,
-     "yoshi_kun": 0.2,
+     "yoshi_kun": 0.3,
      "tezlik": 0,
      "shorts": false
     }
@@ -201,7 +201,7 @@
      "id": "A-Kep-_lSEY",
      "sarlavha": "Which Puppy Hero Wins? 4-Lane Tiles Hop Challenge 🎵",
      "korishlar": 0,
-     "yoshi_kun": 13.2,
+     "yoshi_kun": 13.3,
      "tezlik": 0,
      "shorts": false
     }
@@ -216,16 +216,16 @@
     {
      "id": "RLhBhqyOVy8",
      "sarlavha": "땅 200만 평을 한순간에 날린 삼성 창업주의 20대",
-     "korishlar": 1335,
-     "yoshi_kun": 0.4,
-     "tezlik": 2.7,
+     "korishlar": 1334,
+     "yoshi_kun": 0.5,
+     "tezlik": 2.64,
      "shorts": true
     },
     {
      "id": "PPjHaH7gaZI",
      "sarlavha": "소 판 돈 훔쳐 가출한 소년, 66년 뒤 소 1001마리로 갚다",
      "korishlar": 1162,
-     "yoshi_kun": 1.4,
+     "yoshi_kun": 1.5,
      "tezlik": 1.46,
      "shorts": true
     },
@@ -233,15 +233,15 @@
      "id": "WMYBlYfjKCw",
      "sarlavha": "바다를 배 한 척으로 막아버린 정주영 회장 (정주영 공법)",
      "korishlar": 1282,
-     "yoshi_kun": 2.4,
-     "tezlik": 1.31,
+     "yoshi_kun": 2.5,
+     "tezlik": 1.3,
      "shorts": true
     },
     {
      "id": "zK-_EmAX2YI",
      "sarlavha": "조선소도 없이 배를 판 남자, 정주영의 500원 지폐 한 장",
      "korishlar": 1202,
-     "yoshi_kun": 3.4,
+     "yoshi_kun": 3.5,
      "tezlik": 1.07,
      "shorts": true
     },
@@ -249,7 +249,7 @@
      "id": "nsbs6SIalKs",
      "sarlavha": "현대 정주영 회장이 빈대한테 배운 성공 비결",
      "korishlar": 1247,
-     "yoshi_kun": 4.4,
+     "yoshi_kun": 4.5,
      "tezlik": 1,
      "shorts": true
     },
@@ -257,7 +257,7 @@
      "id": "uwidse1MGSs",
      "sarlavha": "소 판 돈 70전 들고 가출한 열아홉 소년, 500원 지폐 한 장으로 조선소를 짓다 | 정주영 일대기 1편",
      "korishlar": 104,
-     "yoshi_kun": 4.4,
+     "yoshi_kun": 4.5,
      "tezlik": 0.08,
      "shorts": false
     },
@@ -286,9 +286,9 @@
     {
      "id": "kqD1m3CNaww",
      "sarlavha": "Thanking God for life. I'm one of the blessed ones. #spiritualwarrior #journey #god #faith",
-     "korishlar": 1498,
+     "korishlar": 1572,
      "yoshi_kun": 1.4,
-     "tezlik": 19.53,
+     "tezlik": 20.41,
      "shorts": true
     },
     {
@@ -296,7 +296,7 @@
      "sarlavha": "Join me for dinner! #cow #saltfish #rice #cabbage #shortsfeed",
      "korishlar": 926,
      "yoshi_kun": 0.9,
-     "tezlik": 14.6,
+     "tezlik": 14.48,
      "shorts": true
     },
     {
@@ -304,15 +304,15 @@
      "sarlavha": "I'm still standing. Thank you, Jesus! #believe #life #live #faith #love #jesusstrong",
      "korishlar": 965,
      "yoshi_kun": 1.7,
-     "tezlik": 11.79,
+     "tezlik": 11.76,
      "shorts": true
     },
     {
      "id": "kzGfWhcpbyc",
      "sarlavha": "Please accept this prayer. We need God's blessings! #covering #blessings #prayer #god",
-     "korishlar": 365,
+     "korishlar": 361,
      "yoshi_kun": 0.7,
-     "tezlik": 6.26,
+     "tezlik": 6.12,
      "shorts": true
     },
     {
@@ -320,7 +320,7 @@
      "sarlavha": "The greatest sacrifice of all. #jesus #faith #father #honor",
      "korishlar": 467,
      "yoshi_kun": 2.7,
-     "tezlik": 4.74,
+     "tezlik": 4.73,
      "shorts": true
     },
     {
@@ -344,7 +344,7 @@
      "sarlavha": "What's on your plate today?",
      "korishlar": 166,
      "yoshi_kun": 1.1,
-     "tezlik": 2.38,
+     "tezlik": 2.36,
      "shorts": true
     }
    ]
@@ -366,8 +366,8 @@
     {
      "id": "O49HYVGf2zc",
      "sarlavha": "What's y'all favorite verse? #ESTGee",
-     "korishlar": 3820,
-     "yoshi_kun": 1,
+     "korishlar": 3849,
+     "yoshi_kun": 1.1,
      "tezlik": 1.42,
      "shorts": true
     }
@@ -380,64 +380,64 @@
     {
      "id": "wU613pWdvEY",
      "sarlavha": "Every. Last. Grain.",
-     "korishlar": 1631582,
-     "yoshi_kun": 6.7,
-     "tezlik": 5.73,
+     "korishlar": 1632600,
+     "yoshi_kun": 6.8,
+     "tezlik": 5.72,
      "shorts": false
     },
     {
      "id": "87BIVPpUhLg",
      "sarlavha": "This Is A Game About Punching Walls For Money",
-     "korishlar": 395023,
-     "yoshi_kun": 3.7,
-     "tezlik": 1.76,
+     "korishlar": 395516,
+     "yoshi_kun": 3.8,
+     "tezlik": 1.75,
      "shorts": false
     },
     {
      "id": "No45OGnroJY",
      "sarlavha": "Quadrillion Carrots Is Good",
-     "korishlar": 185749,
-     "yoshi_kun": 0.7,
-     "tezlik": 1.58,
+     "korishlar": 189529,
+     "yoshi_kun": 0.8,
+     "tezlik": 1.6,
      "shorts": false
     },
     {
      "id": "rT-VFht2WIw",
      "sarlavha": "I Drank The Entire Ocean",
-     "korishlar": 373116,
-     "yoshi_kun": 5.7,
+     "korishlar": 373451,
+     "yoshi_kun": 5.8,
      "tezlik": 1.4,
      "shorts": false
     },
     {
      "id": "HHBskgWxKkk",
      "sarlavha": "The full game is finally here",
-     "korishlar": 426085,
-     "yoshi_kun": 9.7,
+     "korishlar": 426270,
+     "yoshi_kun": 9.8,
      "tezlik": 1.29,
      "shorts": false
     },
     {
      "id": "jA7tvHX3Rh8",
      "sarlavha": "I Had To Cut Every Piece Of Grass",
-     "korishlar": 370504,
-     "yoshi_kun": 7.7,
+     "korishlar": 370740,
+     "yoshi_kun": 7.8,
      "tezlik": 1.23,
      "shorts": false
     },
     {
      "id": "s2a1b7AaNm8",
      "sarlavha": "I Cut Down 10,000 Bamboo So You Can Sleep",
-     "korishlar": 432733,
-     "yoshi_kun": 13.7,
+     "korishlar": 432812,
+     "yoshi_kun": 13.8,
      "tezlik": 1.14,
      "shorts": false
     },
     {
      "id": "diDJQUpkAcg",
      "sarlavha": "I Literally Mined An Entire Asteroid To Save Earth",
-     "korishlar": 360593,
-     "yoshi_kun": 10.7,
+     "korishlar": 360745,
+     "yoshi_kun": 10.8,
      "tezlik": 1.05,
      "shorts": false
     }
@@ -470,7 +470,7 @@
   "• Vortex World: eng kuchlisi «Iron Horse – A Man Builds a Living Horse From Scrap Metal» (8.1×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "🔑 Raqiblarda ko'tarilayotgan so'zlar: faith, life, believe, jesus, love, prayer",
   "📐 Viral 17 ta videoda: 1 tasida raqam, 1 tasida savol, 11 tasi Shorts; sarlavha o'rtacha 61 belgi",
-  "💡 G'oya: «Thanking God for life. I'm one of the blessed ones. #spiritualwarrior #journey #god #faith» (@vision-246, 19.5×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «Join me for dinner! #cow #saltfish #rice #cabbage #shortsfeed» (@vision-246, 14.6×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "💡 G'oya: «Thanking God for life. I'm one of the blessed ones. #spiritualwarrior #journey #god #faith» (@vision-246, 20.4×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «Join me for dinner! #cow #saltfish #rice #cabbage #shortsfeed» (@vision-246, 14.5×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
