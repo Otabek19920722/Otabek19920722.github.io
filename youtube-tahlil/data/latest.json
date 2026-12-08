@@ -1,109 +1,109 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
- "kun": "2026-12-07",
- "yangilandi": "2026-12-07T02:52:39.193Z",
+ "kun": "2026-12-08",
+ "yangilandi": "2026-12-08T06:47:31.412Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
    "obunachi": 129,
-   "obunachi_ortishi_1kun": 6,
-   "obunachi_ortishi_7kun": 16,
-   "korish_ortishi_1kun": 3039,
+   "obunachi_ortishi_1kun": 0,
+   "obunachi_ortishi_7kun": 17,
+   "korish_ortishi_1kun": 221,
    "videolar_30kun": [
+    {
+     "id": "quV75eAkMms",
+     "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
+     "korishlar": 1245,
+     "yoshi_kun": 0.9,
+     "tezlik": 2.9,
+     "shorts": true
+    },
     {
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1177,
-     "yoshi_kun": 0.9,
-     "tezlik": 2.71,
+     "yoshi_kun": 2,
+     "tezlik": 1.98,
      "shorts": true
     },
     {
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
-     "korishlar": 1123,
-     "yoshi_kun": 1.1,
-     "tezlik": 2.39,
+     "korishlar": 1127,
+     "yoshi_kun": 2.2,
+     "tezlik": 1.83,
      "shorts": true
     },
     {
      "id": "_n6vlFWBN-E",
      "sarlavha": "다리를 끊으라는 명령 45분 뒤, 한강 인도교가 폭파됐다 #shorts",
-     "korishlar": 1137,
-     "yoshi_kun": 2.1,
-     "tezlik": 1.86,
+     "korishlar": 1138,
+     "yoshi_kun": 3.2,
+     "tezlik": 1.6,
      "shorts": true
     },
     {
      "id": "4tkmluawUew",
      "sarlavha": "라디오는 이기고 있다고 했다… 대통령은 이미 떠났다 #shorts",
-     "korishlar": 1103,
-     "yoshi_kun": 2,
-     "tezlik": 1.84,
+     "korishlar": 1106,
+     "yoshi_kun": 3.1,
+     "tezlik": 1.57,
      "shorts": true
     },
     {
      "id": "aivfqadxb4g",
      "sarlavha": "새벽 2시 30분, 한강 다리가 끊겼다 #shorts",
-     "korishlar": 923,
-     "yoshi_kun": 2.2,
-     "tezlik": 1.49,
-     "shorts": true
-    },
-    {
-     "id": "lSxxGxvCSvs",
-     "sarlavha": "한강 다리 폭파, 성공일까 실패일까? 그 엿새의 비밀 #shorts",
-     "korishlar": 825,
-     "yoshi_kun": 2.7,
-     "tezlik": 1.22,
+     "korishlar": 919,
+     "yoshi_kun": 3.3,
+     "tezlik": 1.27,
      "shorts": true
     },
     {
      "id": "iENfGyCqK9U",
      "sarlavha": "성심당은 이 배에서 시작됐습니다… 찐빵 300개, 100개는 나눔",
-     "korishlar": 1034,
-     "yoshi_kun": 4.9,
-     "tezlik": 1.2,
-     "shorts": true
-    },
-    {
-     "id": "IpbqTHf1Edg",
-     "sarlavha": "정원 12명 배에 1만 4천 명이 탔습니다… 사흘 뒤 벌어진 일",
-     "korishlar": 1008,
-     "yoshi_kun": 5.6,
-     "tezlik": 1.11,
+     "korishlar": 1037,
+     "yoshi_kun": 6,
+     "tezlik": 1.13,
      "shorts": true
     },
     {
      "id": "dxD1J6kSMp8",
      "sarlavha": "조선소도 없이 지폐 한 장으로 배를 판 남자",
      "korishlar": 1253,
-     "yoshi_kun": 9.7,
-     "tezlik": 1.11,
+     "yoshi_kun": 10.9,
+     "tezlik": 1.08,
      "shorts": false
+    },
+    {
+     "id": "lSxxGxvCSvs",
+     "sarlavha": "한강 다리 폭파, 성공일까 실패일까? 그 엿새의 비밀 #shorts",
+     "korishlar": 826,
+     "yoshi_kun": 3.8,
+     "tezlik": 1.08,
+     "shorts": true
+    },
+    {
+     "id": "IpbqTHf1Edg",
+     "sarlavha": "정원 12명 배에 1만 4천 명이 탔습니다… 사흘 뒤 벌어진 일",
+     "korishlar": 1008,
+     "yoshi_kun": 6.8,
+     "tezlik": 1.05,
+     "shorts": true
     },
     {
      "id": "Hjukas1XRl8",
      "sarlavha": "땅속 410km에 바다 하나가 더 있다고요?",
      "korishlar": 1136,
-     "yoshi_kun": 8,
-     "tezlik": 1.08,
+     "yoshi_kun": 9.2,
+     "tezlik": 1.05,
      "shorts": true
     },
     {
      "id": "oPuIQALT9t8",
      "sarlavha": "땅속 2,900km에서 체중계에 올라가면 76kg?",
      "korishlar": 1107,
-     "yoshi_kun": 7.8,
-     "tezlik": 1.07,
-     "shorts": true
-    },
-    {
-     "id": "XjDW0uoCLYI",
-     "sarlavha": "세계에서 제일 깊은 구멍, 입구가 라면 냄비 크기?",
-     "korishlar": 1125,
-     "yoshi_kun": 8.2,
-     "tezlik": 1.06,
+     "yoshi_kun": 8.9,
+     "tezlik": 1.03,
      "shorts": true
     }
    ]
@@ -113,21 +113,21 @@
    "obunachi": 70,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 60,
+   "korish_ortishi_1kun": 74,
    "videolar_30kun": [
     {
      "id": "_qAkFazVW4s",
      "sarlavha": "Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes",
-     "korishlar": 917,
-     "yoshi_kun": 25.7,
-     "tezlik": 8.43,
+     "korishlar": 920,
+     "yoshi_kun": 26.9,
+     "tezlik": 8.37,
      "shorts": false
     },
     {
      "id": "y6DuxeJpRuc",
      "sarlavha": "Activ -- Muse | Deep House & Tropical Chill Vibes",
-     "korishlar": 77,
-     "yoshi_kun": 22.6,
+     "korishlar": 78,
+     "yoshi_kun": 23.8,
      "tezlik": 0.75,
      "shorts": false
     },
@@ -135,7 +135,7 @@
      "id": "i0Xh_eXN4FE",
      "sarlavha": "Activ  --  Twende — Energetic Afro House & Tribal Percussion Mix",
      "korishlar": 3,
-     "yoshi_kun": 8.2,
+     "yoshi_kun": 9.4,
      "tezlik": 0.04,
      "shorts": false
     },
@@ -143,7 +143,7 @@
      "id": "D62sO1Z9AQM",
      "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
      "korishlar": 3,
-     "yoshi_kun": 15.5,
+     "yoshi_kun": 16.6,
      "tezlik": 0.03,
      "shorts": false
     }
@@ -160,7 +160,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 0,
-     "yoshi_kun": 3.5,
+     "yoshi_kun": 4.7,
      "tezlik": 0,
      "shorts": false
     }
@@ -171,13 +171,13 @@
    "obunachi": 7,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 1,
+   "korish_ortishi_1kun": 2,
    "videolar_30kun": [
     {
      "id": "A-Kep-_lSEY",
      "sarlavha": "Which Puppy Hero Wins? 4-Lane Tiles Hop Challenge 🎵",
      "korishlar": 0,
-     "yoshi_kun": 16.5,
+     "yoshi_kun": 17.7,
      "tezlik": 0,
      "shorts": false
     }
@@ -187,140 +187,140 @@
  "raqiblar": [
   {
    "nom": "부자탐정",
-   "obunachi": 19,
+   "obunachi": 21,
    "videolar_14kun": [
     {
      "id": "wbOK7HojXE4",
      "sarlavha": "18개월 공사를 6개월에, 20년 걸린다던 반도체를 6개월에",
-     "korishlar": 1265,
-     "yoshi_kun": 0.7,
-     "tezlik": 2.64,
+     "korishlar": 1268,
+     "yoshi_kun": 1.9,
+     "tezlik": 1.88,
      "shorts": true
     },
     {
      "id": "gsFzolknWCs",
      "sarlavha": "일흔넷 회장님의 전화 한 통 \"삼성은 반도체를 해야겠다\"",
-     "korishlar": 1354,
-     "yoshi_kun": 1.7,
-     "tezlik": 1.98,
+     "korishlar": 1357,
+     "yoshi_kun": 2.9,
+     "tezlik": 1.7,
      "shorts": true
     },
     {
      "id": "VKONPS_0c48",
      "sarlavha": "수입 설탕 3분의 1 값, 전쟁 중 설탕 공장 세운 이병철",
-     "korishlar": 1236,
-     "yoshi_kun": 2.7,
-     "tezlik": 1.51,
+     "korishlar": 1241,
+     "yoshi_kun": 3.9,
+     "tezlik": 1.38,
      "shorts": true
     },
     {
      "id": "RLhBhqyOVy8",
      "sarlavha": "땅 200만 평을 한순간에 날린 삼성 창업주의 20대",
-     "korishlar": 1341,
-     "yoshi_kun": 3.7,
-     "tezlik": 1.44,
+     "korishlar": 1343,
+     "yoshi_kun": 4.9,
+     "tezlik": 1.36,
      "shorts": true
     },
     {
      "id": "WMYBlYfjKCw",
      "sarlavha": "바다를 배 한 척으로 막아버린 정주영 회장 (정주영 공법)",
-     "korishlar": 1282,
-     "yoshi_kun": 5.7,
-     "tezlik": 1.16,
+     "korishlar": 1284,
+     "yoshi_kun": 6.9,
+     "tezlik": 1.13,
      "shorts": true
     },
     {
      "id": "PPjHaH7gaZI",
      "sarlavha": "소 판 돈 훔쳐 가출한 소년, 66년 뒤 소 1001마리로 갚다",
-     "korishlar": 1160,
-     "yoshi_kun": 4.7,
-     "tezlik": 1.13,
+     "korishlar": 1164,
+     "yoshi_kun": 5.9,
+     "tezlik": 1.09,
      "shorts": true
     },
     {
      "id": "zK-_EmAX2YI",
      "sarlavha": "조선소도 없이 배를 판 남자, 정주영의 500원 지폐 한 장",
-     "korishlar": 1203,
-     "yoshi_kun": 6.7,
-     "tezlik": 1.02,
+     "korishlar": 1205,
+     "yoshi_kun": 7.9,
+     "tezlik": 1.01,
      "shorts": true
     },
     {
      "id": "nsbs6SIalKs",
      "sarlavha": "현대 정주영 회장이 빈대한테 배운 성공 비결",
-     "korishlar": 1248,
-     "yoshi_kun": 7.7,
-     "tezlik": 1,
+     "korishlar": 1250,
+     "yoshi_kun": 8.9,
+     "tezlik": 0.99,
      "shorts": true
     }
    ]
   },
   {
    "nom": "@vision-246",
-   "obunachi": 2920,
+   "obunachi": 2930,
    "videolar_14kun": [
     {
      "id": "Vd8WHYXeVO4",
      "sarlavha": "A sign from God. #believe #god  #faith #reachmorepeople",
-     "korishlar": 1414,
-     "yoshi_kun": 0.4,
-     "tezlik": 9.26,
+     "korishlar": 2485,
+     "yoshi_kun": 1.5,
+     "tezlik": 24.69,
+     "shorts": true
+    },
+    {
+     "id": "NtH2522sdns",
+     "sarlavha": "A relationship with God can't be broken. #believe #faith  #faithforever #god",
+     "korishlar": 1247,
+     "yoshi_kun": 1.1,
+     "tezlik": 14.14,
+     "shorts": false
+    },
+    {
+     "id": "aJXam_MFV3Q",
+     "sarlavha": "Jesus is first! #faith #love #jesus #sacrifice #life #believe",
+     "korishlar": 881,
+     "yoshi_kun": 0.7,
+     "tezlik": 11.9,
      "shorts": true
     },
     {
      "id": "LyqVRVH9sx0",
      "sarlavha": "Don't forget to pray! #power #faith #connection #believe",
-     "korishlar": 1304,
-     "yoshi_kun": 1.5,
-     "tezlik": 4.96,
+     "korishlar": 1342,
+     "yoshi_kun": 2.7,
+     "tezlik": 10.74,
      "shorts": true
     },
     {
      "id": "BvwBBtkVmfo",
      "sarlavha": "Let's eat peoples! #pumpkin #rice #chicken #corn #potato",
      "korishlar": 884,
-     "yoshi_kun": 2,
-     "tezlik": 2.98,
-     "shorts": true
-    },
-    {
-     "id": "yaRS-LL-MWA",
-     "sarlavha": "My God is the great provider! #mygod mygod #believe #faith #godonlyknows #backtogod",
-     "korishlar": 747,
-     "yoshi_kun": 1.3,
-     "tezlik": 2.97,
+     "yoshi_kun": 3.2,
+     "tezlik": 6.58,
      "shorts": true
     },
     {
      "id": "q-TuW2hgTEA",
      "sarlavha": "Have a seat! #eggs #plantain #breadfruit #sausage",
-     "korishlar": 889,
-     "yoshi_kun": 2.2,
-     "tezlik": 2.88,
+     "korishlar": 887,
+     "yoshi_kun": 3.4,
+     "tezlik": 6.43,
      "shorts": true
     },
     {
-     "id": "q2wiDFvIlNg",
-     "sarlavha": "The more bites the tastier! #baked #sweetbread #oven #delicious",
-     "korishlar": 995,
-     "yoshi_kun": 3,
-     "tezlik": 2.85,
+     "id": "yaRS-LL-MWA",
+     "sarlavha": "My God is the great provider! #mygod mygod #believe #faith #godonlyknows #backtogod",
+     "korishlar": 756,
+     "yoshi_kun": 2.5,
+     "tezlik": 6.19,
      "shorts": true
     },
     {
      "id": "P-M3cyYGXfo",
      "sarlavha": "One life to live. #enjoy #life #live #blessings #believe",
-     "korishlar": 461,
-     "yoshi_kun": 0.8,
-     "tezlik": 2.22,
-     "shorts": true
-    },
-    {
-     "id": "njoIRSGyiMI",
-     "sarlavha": "Thank you, Lord. #faith #believe #life #motivation",
-     "korishlar": 791,
-     "yoshi_kun": 3.4,
-     "tezlik": 2.16,
+     "korishlar": 498,
+     "yoshi_kun": 2,
+     "tezlik": 4.47,
      "shorts": true
     }
    ]
@@ -342,9 +342,9 @@
     {
      "id": "O49HYVGf2zc",
      "sarlavha": "What's y'all favorite verse? #ESTGee",
-     "korishlar": 11075,
-     "yoshi_kun": 4.3,
-     "tezlik": 1.95,
+     "korishlar": 11847,
+     "yoshi_kun": 5.5,
+     "tezlik": 1.91,
      "shorts": true
     }
    ]
@@ -356,65 +356,65 @@
     {
      "id": "wU613pWdvEY",
      "sarlavha": "Every. Last. Grain.",
-     "korishlar": 1731947,
-     "yoshi_kun": 10,
-     "tezlik": 5.45,
+     "korishlar": 1760533,
+     "yoshi_kun": 11.2,
+     "tezlik": 4.81,
      "shorts": false
     },
     {
      "id": "yKJHUnG2UuE",
      "sarlavha": "Absolute S+ Tier Incremental",
-     "korishlar": 525237,
-     "yoshi_kun": 1,
+     "korishlar": 789937,
+     "yoshi_kun": 2.2,
      "tezlik": 4.16,
+     "shorts": false
+    },
+    {
+     "id": "2tWOTJISXOU",
+     "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
+     "korishlar": 324140,
+     "yoshi_kun": 1.2,
+     "tezlik": 2.19,
      "shorts": false
     },
     {
      "id": "87BIVPpUhLg",
      "sarlavha": "This Is A Game About Punching Walls For Money",
-     "korishlar": 446943,
-     "yoshi_kun": 7,
-     "tezlik": 1.62,
+     "korishlar": 458913,
+     "yoshi_kun": 8.2,
+     "tezlik": 1.42,
      "shorts": false
     },
     {
      "id": "DdMq1OvjTWo",
      "sarlavha": "I Literally Extinguished The Sun",
-     "korishlar": 310919,
-     "yoshi_kun": 3,
-     "tezlik": 1.58,
+     "korishlar": 334934,
+     "yoshi_kun": 4.2,
+     "tezlik": 1.36,
      "shorts": false
     },
     {
      "id": "No45OGnroJY",
      "sarlavha": "Quadrillion Carrots Is Good",
-     "korishlar": 344716,
-     "yoshi_kun": 4,
-     "tezlik": 1.57,
+     "korishlar": 362369,
+     "yoshi_kun": 5.2,
+     "tezlik": 1.35,
      "shorts": false
     },
     {
      "id": "rT-VFht2WIw",
      "sarlavha": "I Drank The Entire Ocean",
-     "korishlar": 424044,
-     "yoshi_kun": 9,
-     "tezlik": 1.39,
+     "korishlar": 434046,
+     "yoshi_kun": 10.2,
+     "tezlik": 1.23,
      "shorts": false
     },
     {
-     "id": "hTDIznyuX9A",
-     "sarlavha": "It Got A Sequel",
-     "korishlar": 215676,
-     "yoshi_kun": 2,
-     "tezlik": 1.29,
-     "shorts": false
-    },
-    {
-     "id": "HHBskgWxKkk",
-     "sarlavha": "The full game is finally here",
-     "korishlar": 447807,
-     "yoshi_kun": 13,
-     "tezlik": 1.27,
+     "id": "jA7tvHX3Rh8",
+     "sarlavha": "I Had To Cut Every Piece Of Grass",
+     "korishlar": 416210,
+     "yoshi_kun": 12.2,
+     "tezlik": 1.1,
      "shorts": false
     }
    ]
@@ -441,13 +441,13 @@
   }
  ],
  "qoidali_xulosa": [
-  "• 한국의 어제와 오늘: Shorts uzun videolardan 9.2× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
-  "• ActivMusic: eng kuchlisi «ACTIV --  Cold Glass Sight» (127.3×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
+  "• 한국의 어제와 오늘: Shorts uzun videolardan 9.0× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
+  "• ActivMusic: eng kuchlisi «ACTIV --  Cold Glass Sight» (127.4×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• Vortex World: eng kuchlisi «Iron Horse – A Man Builds a Living Horse From Scrap Metal» (8.1×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
-  "🔑 Raqiblarda ko'tarilayotgan so'zlar: believe, faith, sweetbread, oven, 반도체를, life",
-  "📐 Viral 18 ta videoda: 2 tasida raqam, 1 tasida savol, 13 tasi Shorts; sarlavha o'rtacha 45 belgi",
-  "💡 G'oya: «A sign from God. #believe #god  #faith #reachmorepeople» (@vision-246, 9.3×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «Every. Last. Grain.» (DangerouslyFunny, 5.4×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "🔑 Raqiblarda ko'tarilayotgan so'zlar: believe, faith, life, love, rice, motivation",
+  "📐 Viral 19 ta videoda: 2 tasida raqam, 1 tasida savol, 14 tasi Shorts; sarlavha o'rtacha 53 belgi",
+  "💡 G'oya: «A sign from God. #believe #god  #faith #reachmorepeople» (@vision-246, 24.7×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «A relationship with God can't be broken. #believe #faith  #faithforever #god» (@vision-246, 14.1×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
