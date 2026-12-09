@@ -1,109 +1,109 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
- "kun": "2026-12-08",
- "yangilandi": "2026-12-08T07:16:32.686Z",
+ "kun": "2026-12-09",
+ "yangilandi": "2026-12-09T04:53:05.529Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
    "obunachi": 129,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 17,
-   "korish_ortishi_1kun": 221,
+   "korish_ortishi_1kun": 1671,
    "videolar_30kun": [
     {
      "id": "quV75eAkMms",
      "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
      "korishlar": 1245,
-     "yoshi_kun": 0.9,
-     "tezlik": 2.88,
+     "yoshi_kun": 1.8,
+     "tezlik": 2.21,
      "shorts": true
     },
     {
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
-     "korishlar": 1177,
-     "yoshi_kun": 2.1,
-     "tezlik": 1.98,
+     "korishlar": 1179,
+     "yoshi_kun": 3,
+     "tezlik": 1.72,
      "shorts": true
     },
     {
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
-     "korishlar": 1127,
-     "yoshi_kun": 2.3,
-     "tezlik": 1.83,
+     "korishlar": 1131,
+     "yoshi_kun": 3.2,
+     "tezlik": 1.61,
      "shorts": true
     },
     {
      "id": "_n6vlFWBN-E",
      "sarlavha": "다리를 끊으라는 명령 45분 뒤, 한강 인도교가 폭파됐다 #shorts",
-     "korishlar": 1139,
-     "yoshi_kun": 3.3,
-     "tezlik": 1.6,
+     "korishlar": 1140,
+     "yoshi_kun": 4.2,
+     "tezlik": 1.46,
      "shorts": true
     },
     {
      "id": "4tkmluawUew",
      "sarlavha": "라디오는 이기고 있다고 했다… 대통령은 이미 떠났다 #shorts",
      "korishlar": 1106,
-     "yoshi_kun": 3.2,
-     "tezlik": 1.57,
+     "yoshi_kun": 4.1,
+     "tezlik": 1.43,
      "shorts": true
     },
     {
      "id": "aivfqadxb4g",
      "sarlavha": "새벽 2시 30분, 한강 다리가 끊겼다 #shorts",
      "korishlar": 919,
-     "yoshi_kun": 3.3,
-     "tezlik": 1.27,
+     "yoshi_kun": 4.2,
+     "tezlik": 1.16,
      "shorts": true
     },
     {
      "id": "iENfGyCqK9U",
      "sarlavha": "성심당은 이 배에서 시작됐습니다… 찐빵 300개, 100개는 나눔",
      "korishlar": 1037,
-     "yoshi_kun": 6,
-     "tezlik": 1.13,
+     "yoshi_kun": 6.9,
+     "tezlik": 1.08,
      "shorts": true
     },
     {
      "id": "dxD1J6kSMp8",
      "sarlavha": "조선소도 없이 지폐 한 장으로 배를 판 남자",
      "korishlar": 1253,
-     "yoshi_kun": 10.9,
-     "tezlik": 1.08,
+     "yoshi_kun": 11.8,
+     "tezlik": 1.06,
      "shorts": false
-    },
-    {
-     "id": "lSxxGxvCSvs",
-     "sarlavha": "한강 다리 폭파, 성공일까 실패일까? 그 엿새의 비밀 #shorts",
-     "korishlar": 827,
-     "yoshi_kun": 3.9,
-     "tezlik": 1.08,
-     "shorts": true
     },
     {
      "id": "Hjukas1XRl8",
      "sarlavha": "땅속 410km에 바다 하나가 더 있다고요?",
      "korishlar": 1136,
-     "yoshi_kun": 9.2,
-     "tezlik": 1.05,
+     "yoshi_kun": 10.1,
+     "tezlik": 1.02,
      "shorts": true
     },
     {
      "id": "IpbqTHf1Edg",
      "sarlavha": "정원 12명 배에 1만 4천 명이 탔습니다… 사흘 뒤 벌어진 일",
      "korishlar": 1008,
-     "yoshi_kun": 6.8,
-     "tezlik": 1.05,
+     "yoshi_kun": 7.7,
+     "tezlik": 1.01,
      "shorts": true
     },
     {
      "id": "oPuIQALT9t8",
      "sarlavha": "땅속 2,900km에서 체중계에 올라가면 76kg?",
      "korishlar": 1107,
-     "yoshi_kun": 8.9,
-     "tezlik": 1.03,
+     "yoshi_kun": 9.8,
+     "tezlik": 1,
+     "shorts": true
+    },
+    {
+     "id": "XjDW0uoCLYI",
+     "sarlavha": "세계에서 제일 깊은 구멍, 입구가 라면 냄비 크기?",
+     "korishlar": 1125,
+     "yoshi_kun": 10.3,
+     "tezlik": 1,
      "shorts": true
     }
    ]
@@ -113,29 +113,29 @@
    "obunachi": 70,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 74,
+   "korish_ortishi_1kun": 64,
    "videolar_30kun": [
     {
      "id": "_qAkFazVW4s",
      "sarlavha": "Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes",
-     "korishlar": 920,
-     "yoshi_kun": 26.9,
-     "tezlik": 8.37,
+     "korishlar": 923,
+     "yoshi_kun": 27.8,
+     "tezlik": 8.33,
      "shorts": false
     },
     {
      "id": "y6DuxeJpRuc",
      "sarlavha": "Activ -- Muse | Deep House & Tropical Chill Vibes",
      "korishlar": 78,
-     "yoshi_kun": 23.8,
-     "tezlik": 0.75,
+     "yoshi_kun": 24.7,
+     "tezlik": 0.74,
      "shorts": false
     },
     {
      "id": "i0Xh_eXN4FE",
      "sarlavha": "Activ  --  Twende — Energetic Afro House & Tribal Percussion Mix",
      "korishlar": 3,
-     "yoshi_kun": 9.4,
+     "yoshi_kun": 10.3,
      "tezlik": 0.04,
      "shorts": false
     },
@@ -143,7 +143,7 @@
      "id": "D62sO1Z9AQM",
      "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
      "korishlar": 3,
-     "yoshi_kun": 16.7,
+     "yoshi_kun": 17.6,
      "tezlik": 0.03,
      "shorts": false
     }
@@ -160,7 +160,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 0,
-     "yoshi_kun": 4.7,
+     "yoshi_kun": 5.6,
      "tezlik": 0,
      "shorts": false
     }
@@ -171,13 +171,13 @@
    "obunachi": 7,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 2,
+   "korish_ortishi_1kun": 0,
    "videolar_30kun": [
     {
      "id": "A-Kep-_lSEY",
      "sarlavha": "Which Puppy Hero Wins? 4-Lane Tiles Hop Challenge 🎵",
      "korishlar": 0,
-     "yoshi_kun": 17.7,
+     "yoshi_kun": 18.6,
      "tezlik": 0,
      "shorts": false
     }
@@ -186,235 +186,71 @@
  ],
  "raqiblar": [
   {
-   "nom": "부자탐정",
-   "obunachi": 21,
+   "nom": "맨손의 거인",
+   "obunachi": 46,
    "videolar_14kun": [
     {
-     "id": "wbOK7HojXE4",
-     "sarlavha": "18개월 공사를 6개월에, 20년 걸린다던 반도체를 6개월에",
-     "korishlar": 1268,
-     "yoshi_kun": 1.9,
-     "tezlik": 1.88,
-     "shorts": true
+     "id": "kuiRPf6l_nI",
+     "sarlavha": "월세 못 내 시리얼 팔던 백수가 100조 기업을 세운 방법 | 브라이언 체스키",
+     "korishlar": 1129,
+     "yoshi_kun": 0.3,
+     "tezlik": 1.61,
+     "shorts": false
     },
     {
-     "id": "gsFzolknWCs",
-     "sarlavha": "일흔넷 회장님의 전화 한 통 \"삼성은 반도체를 해야겠다\"",
-     "korishlar": 1357,
-     "yoshi_kun": 2.9,
-     "tezlik": 1.69,
-     "shorts": true
+     "id": "H8kh23CkTqw",
+     "sarlavha": "비웃음당하고 쫓겨난 뒤 10년 만에 상대 회사를 파산시킨 남자 | 리드 헤이스팅스",
+     "korishlar": 1209,
+     "yoshi_kun": 0.8,
+     "tezlik": 1.14,
+     "shorts": false
     },
     {
-     "id": "VKONPS_0c48",
-     "sarlavha": "수입 설탕 3분의 1 값, 전쟁 중 설탕 공장 세운 이병철",
-     "korishlar": 1241,
-     "yoshi_kun": 3.9,
-     "tezlik": 1.37,
-     "shorts": true
+     "id": "7TBqVbSzcrg",
+     "sarlavha": "자기가 세운 회사에서 쫓겨난 뒤 연봉 1달러로 돌아와 복수한 남자 | 스티브 잡스",
+     "korishlar": 1468,
+     "yoshi_kun": 1.5,
+     "tezlik": 1.06,
+     "shorts": false
     },
     {
-     "id": "RLhBhqyOVy8",
-     "sarlavha": "땅 200만 평을 한순간에 날린 삼성 창업주의 20대",
-     "korishlar": 1343,
-     "yoshi_kun": 4.9,
-     "tezlik": 1.36,
-     "shorts": true
-    },
-    {
-     "id": "WMYBlYfjKCw",
-     "sarlavha": "바다를 배 한 척으로 막아버린 정주영 회장 (정주영 공법)",
-     "korishlar": 1284,
-     "yoshi_kun": 6.9,
-     "tezlik": 1.13,
-     "shorts": true
-    },
-    {
-     "id": "PPjHaH7gaZI",
-     "sarlavha": "소 판 돈 훔쳐 가출한 소년, 66년 뒤 소 1001마리로 갚다",
-     "korishlar": 1164,
-     "yoshi_kun": 5.9,
-     "tezlik": 1.09,
-     "shorts": true
-    },
-    {
-     "id": "zK-_EmAX2YI",
-     "sarlavha": "조선소도 없이 배를 판 남자, 정주영의 500원 지폐 한 장",
-     "korishlar": 1205,
-     "yoshi_kun": 7.9,
-     "tezlik": 1.01,
-     "shorts": true
-    },
-    {
-     "id": "nsbs6SIalKs",
-     "sarlavha": "현대 정주영 회장이 빈대한테 배운 성공 비결",
-     "korishlar": 1250,
-     "yoshi_kun": 8.9,
-     "tezlik": 0.99,
-     "shorts": true
-    }
-   ]
-  },
-  {
-   "nom": "@vision-246",
-   "obunachi": 2930,
-   "videolar_14kun": [
-    {
-     "id": "Vd8WHYXeVO4",
-     "sarlavha": "A sign from God. #believe #god  #faith #reachmorepeople",
-     "korishlar": 2485,
-     "yoshi_kun": 1.6,
-     "tezlik": 24.62,
-     "shorts": true
-    },
-    {
-     "id": "NtH2522sdns",
-     "sarlavha": "A relationship with God can't be broken. #believe #faith  #faithforever #god",
-     "korishlar": 1247,
+     "id": "FIV7R5w7zAc",
+     "sarlavha": "65살 빈털터리 노인이 1009번 거절당하고 세운 치킨 제국 | 커널 샌더스",
+     "korishlar": 1211,
      "yoshi_kun": 1.1,
-     "tezlik": 14.07,
+     "tezlik": 1.01,
      "shorts": false
     },
     {
-     "id": "aJXam_MFV3Q",
-     "sarlavha": "Jesus is first! #faith #love #jesus #sacrifice #life #believe",
-     "korishlar": 895,
-     "yoshi_kun": 0.7,
-     "tezlik": 11.99,
-     "shorts": true
-    },
-    {
-     "id": "LyqVRVH9sx0",
-     "sarlavha": "Don't forget to pray! #power #faith #connection #believe",
-     "korishlar": 1342,
-     "yoshi_kun": 2.7,
-     "tezlik": 10.73,
-     "shorts": true
-    },
-    {
-     "id": "BvwBBtkVmfo",
-     "sarlavha": "Let's eat peoples! #pumpkin #rice #chicken #corn #potato",
-     "korishlar": 884,
-     "yoshi_kun": 3.2,
-     "tezlik": 6.57,
-     "shorts": true
-    },
-    {
-     "id": "q-TuW2hgTEA",
-     "sarlavha": "Have a seat! #eggs #plantain #breadfruit #sausage",
-     "korishlar": 887,
-     "yoshi_kun": 3.4,
-     "tezlik": 6.43,
-     "shorts": true
-    },
-    {
-     "id": "yaRS-LL-MWA",
-     "sarlavha": "My God is the great provider! #mygod mygod #believe #faith #godonlyknows #backtogod",
-     "korishlar": 756,
-     "yoshi_kun": 2.5,
-     "tezlik": 6.19,
-     "shorts": true
-    },
-    {
-     "id": "P-M3cyYGXfo",
-     "sarlavha": "One life to live. #enjoy #life #live #blessings #believe",
-     "korishlar": 498,
-     "yoshi_kun": 2,
-     "tezlik": 4.46,
-     "shorts": true
-    }
-   ]
-  },
-  {
-   "nom": "Harish Projects",
-   "obunachi": 297000,
-   "videolar_14kun": []
-  },
-  {
-   "nom": "선점경제",
-   "obunachi": 2,
-   "videolar_14kun": []
-  },
-  {
-   "nom": "EST Gee",
-   "obunachi": 988000,
-   "videolar_14kun": [
-    {
-     "id": "O49HYVGf2zc",
-     "sarlavha": "What's y'all favorite verse? #ESTGee",
-     "korishlar": 11847,
-     "yoshi_kun": 5.5,
-     "tezlik": 1.9,
-     "shorts": true
-    }
-   ]
-  },
-  {
-   "nom": "DangerouslyFunny",
-   "obunachi": 2780000,
-   "videolar_14kun": [
-    {
-     "id": "wU613pWdvEY",
-     "sarlavha": "Every. Last. Grain.",
-     "korishlar": 1760933,
-     "yoshi_kun": 11.2,
-     "tezlik": 4.81,
+     "id": "uxciPy5m5SQ",
+     "sarlavha": "투자자에게 217번 거절당하고 전 세계 4만 매장 세운 남자 | 하워드 슐츠",
+     "korishlar": 1282,
+     "yoshi_kun": 1.3,
+     "tezlik": 1,
      "shorts": false
     },
     {
-     "id": "yKJHUnG2UuE",
-     "sarlavha": "Absolute S+ Tier Incremental",
-     "korishlar": 791741,
-     "yoshi_kun": 2.2,
-     "tezlik": 4.16,
+     "id": "-f9EYYZD70Q",
+     "sarlavha": "조선소도 없이 배부터 판 남자, 500원 지폐 한 장 | 정주영",
+     "korishlar": 1470,
+     "yoshi_kun": 7.1,
+     "tezlik": 0.58,
      "shorts": false
     },
     {
-     "id": "2tWOTJISXOU",
-     "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
-     "korishlar": 325439,
-     "yoshi_kun": 1.2,
-     "tezlik": 2.19,
+     "id": "w7PkOZGaoWg",
+     "sarlavha": "접시 닦던 소년이 세계 첫 5조 달러 회사를 세운 곳 | 젠슨 황",
+     "korishlar": 1252,
+     "yoshi_kun": 7.3,
+     "tezlik": 0.49,
      "shorts": false
     },
     {
-     "id": "87BIVPpUhLg",
-     "sarlavha": "This Is A Game About Punching Walls For Money",
-     "korishlar": 459041,
-     "yoshi_kun": 8.2,
-     "tezlik": 1.42,
-     "shorts": false
-    },
-    {
-     "id": "DdMq1OvjTWo",
-     "sarlavha": "I Literally Extinguished The Sun",
-     "korishlar": 335149,
-     "yoshi_kun": 4.2,
-     "tezlik": 1.36,
-     "shorts": false
-    },
-    {
-     "id": "No45OGnroJY",
-     "sarlavha": "Quadrillion Carrots Is Good",
-     "korishlar": 362596,
-     "yoshi_kun": 5.2,
-     "tezlik": 1.35,
-     "shorts": false
-    },
-    {
-     "id": "rT-VFht2WIw",
-     "sarlavha": "I Drank The Entire Ocean",
-     "korishlar": 434227,
-     "yoshi_kun": 10.2,
-     "tezlik": 1.23,
-     "shorts": false
-    },
-    {
-     "id": "jA7tvHX3Rh8",
-     "sarlavha": "I Had To Cut Every Piece Of Grass",
-     "korishlar": 416556,
-     "yoshi_kun": 12.2,
-     "tezlik": 1.1,
+     "id": "EXESLwEVTg4",
+     "sarlavha": "휴대폰 15만 대를 불태운 삼성 회장 | 이건희",
+     "korishlar": 815,
+     "yoshi_kun": 6.8,
+     "tezlik": 0.33,
      "shorts": false
     }
    ]
@@ -425,9 +261,314 @@
    "videolar_14kun": []
   },
   {
+   "nom": "DangerouslyFunny",
+   "obunachi": 2780000,
+   "videolar_14kun": [
+    {
+     "id": "wU613pWdvEY",
+     "sarlavha": "Every. Last. Grain.",
+     "korishlar": 1779833,
+     "yoshi_kun": 12.1,
+     "tezlik": 4.65,
+     "shorts": false
+    },
+    {
+     "id": "yKJHUnG2UuE",
+     "sarlavha": "Absolute S+ Tier Incremental",
+     "korishlar": 861006,
+     "yoshi_kun": 3.1,
+     "tezlik": 3.89,
+     "shorts": false
+    },
+    {
+     "id": "2tWOTJISXOU",
+     "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
+     "korishlar": 380607,
+     "yoshi_kun": 2.1,
+     "tezlik": 2.01,
+     "shorts": false
+    },
+    {
+     "id": "je3ObAb_t0c",
+     "sarlavha": "I Withered Every Last One",
+     "korishlar": 234215,
+     "yoshi_kun": 1.1,
+     "tezlik": 1.61,
+     "shorts": false
+    },
+    {
+     "id": "87BIVPpUhLg",
+     "sarlavha": "This Is A Game About Punching Walls For Money",
+     "korishlar": 466997,
+     "yoshi_kun": 9.1,
+     "tezlik": 1.37,
+     "shorts": false
+    },
+    {
+     "id": "DdMq1OvjTWo",
+     "sarlavha": "I Literally Extinguished The Sun",
+     "korishlar": 347921,
+     "yoshi_kun": 5.1,
+     "tezlik": 1.29,
+     "shorts": false
+    },
+    {
+     "id": "No45OGnroJY",
+     "sarlavha": "Quadrillion Carrots Is Good",
+     "korishlar": 371419,
+     "yoshi_kun": 6.1,
+     "tezlik": 1.28,
+     "shorts": false
+    },
+    {
+     "id": "rT-VFht2WIw",
+     "sarlavha": "I Drank The Entire Ocean",
+     "korishlar": 442265,
+     "yoshi_kun": 11.1,
+     "tezlik": 1.2,
+     "shorts": false
+    }
+   ]
+  },
+  {
+   "nom": "부자탐정",
+   "obunachi": 23,
+   "videolar_14kun": [
+    {
+     "id": "NCEL4ueuNM0",
+     "sarlavha": "공장은 불타고 빚만 남은 청년, 빚 갚고 은인에게 집까지 선물했다 | 신격호",
+     "korishlar": 1170,
+     "yoshi_kun": 0.8,
+     "tezlik": 2.55,
+     "shorts": true
+    },
+    {
+     "id": "wbOK7HojXE4",
+     "sarlavha": "18개월 공사를 6개월에, 20년 걸린다던 반도체를 6개월에",
+     "korishlar": 1268,
+     "yoshi_kun": 2.8,
+     "tezlik": 1.67,
+     "shorts": true
+    },
+    {
+     "id": "gsFzolknWCs",
+     "sarlavha": "일흔넷 회장님의 전화 한 통 \"삼성은 반도체를 해야겠다\"",
+     "korishlar": 1362,
+     "yoshi_kun": 3.8,
+     "tezlik": 1.58,
+     "shorts": true
+    },
+    {
+     "id": "RLhBhqyOVy8",
+     "sarlavha": "땅 200만 평을 한순간에 날린 삼성 창업주의 20대",
+     "korishlar": 1343,
+     "yoshi_kun": 5.8,
+     "tezlik": 1.32,
+     "shorts": true
+    },
+    {
+     "id": "VKONPS_0c48",
+     "sarlavha": "수입 설탕 3분의 1 값, 전쟁 중 설탕 공장 세운 이병철",
+     "korishlar": 1241,
+     "yoshi_kun": 4.8,
+     "tezlik": 1.31,
+     "shorts": true
+    },
+    {
+     "id": "WMYBlYfjKCw",
+     "sarlavha": "바다를 배 한 척으로 막아버린 정주영 회장 (정주영 공법)",
+     "korishlar": 1284,
+     "yoshi_kun": 7.8,
+     "tezlik": 1.12,
+     "shorts": true
+    },
+    {
+     "id": "PPjHaH7gaZI",
+     "sarlavha": "소 판 돈 훔쳐 가출한 소년, 66년 뒤 소 1001마리로 갚다",
+     "korishlar": 1164,
+     "yoshi_kun": 6.8,
+     "tezlik": 1.07,
+     "shorts": true
+    },
+    {
+     "id": "zK-_EmAX2YI",
+     "sarlavha": "조선소도 없이 배를 판 남자, 정주영의 500원 지폐 한 장",
+     "korishlar": 1205,
+     "yoshi_kun": 8.8,
+     "tezlik": 1,
+     "shorts": true
+    }
+   ]
+  },
+  {
+   "nom": "EST Gee",
+   "obunachi": 988000,
+   "videolar_14kun": [
+    {
+     "id": "O49HYVGf2zc",
+     "sarlavha": "What's y'all favorite verse? #ESTGee",
+     "korishlar": 12162,
+     "yoshi_kun": 6.4,
+     "tezlik": 1.85,
+     "shorts": true
+    }
+   ]
+  },
+  {
    "nom": "Motörhead - Topic",
    "obunachi": 17700,
    "videolar_14kun": []
+  },
+  {
+   "nom": "선점경제",
+   "obunachi": 2,
+   "videolar_14kun": []
+  },
+  {
+   "nom": "Yahki Awakened",
+   "obunachi": 555000,
+   "videolar_14kun": [
+    {
+     "id": "G9lkIpeRu58",
+     "sarlavha": "YOU CANNOT LIVE AN ARTIFICIAL LIFESTYLE AND EXPECT OPTIMAL BIOLOGICAL HEALTH! ☀️🌱",
+     "korishlar": 23465,
+     "yoshi_kun": 3.1,
+     "tezlik": 3.04,
+     "shorts": false
+    },
+    {
+     "id": "VdPJGuzJhg4",
+     "sarlavha": "ARE YOU ACCELERATING YOUR OWN AGING? 🧬",
+     "korishlar": 14003,
+     "yoshi_kun": 5.3,
+     "tezlik": 1.47,
+     "shorts": false
+    },
+    {
+     "id": "L2HX_PFYm8k",
+     "sarlavha": "FOOD IS INFORMATION! WHAT INFORMATION ARE YOU FEEDING YOUR CELLS?",
+     "korishlar": 7136,
+     "yoshi_kun": 2.1,
+     "tezlik": 1.08,
+     "shorts": false
+    }
+   ]
+  },
+  {
+   "nom": "HardikSoni Art & Vlogs",
+   "obunachi": 5860000,
+   "videolar_14kun": [
+    {
+     "id": "CPfSGPs5BMo",
+     "sarlavha": "Behen ka Birthday 😭 Snapdeal",
+     "korishlar": 2057470,
+     "yoshi_kun": 9.8,
+     "tezlik": 10.44,
+     "shorts": true
+    },
+    {
+     "id": "V4roS4JKyfY",
+     "sarlavha": "Me & My Room 😭 Snapdeal",
+     "korishlar": 745368,
+     "yoshi_kun": 12.9,
+     "tezlik": 3.39,
+     "shorts": true
+    },
+    {
+     "id": "fFufN5vHLwg",
+     "sarlavha": "Final result Of Art competition? VOTE and Win PS5",
+     "korishlar": 195780,
+     "yoshi_kun": 5.7,
+     "tezlik": 1.24,
+     "shorts": true
+    },
+    {
+     "id": "vrnIX3TDaCo",
+     "sarlavha": "FINAL - ART COMPETITION 2026 🔥 Vote for winner || WIN - Ps5, Gaming chair, Cycle And More 😱",
+     "korishlar": 167480,
+     "yoshi_kun": 6.7,
+     "tezlik": 0.99,
+     "shorts": false
+    },
+    {
+     "id": "j0sD9Gta-pA",
+     "sarlavha": "Only 20 Artists Survived… NOW IT'S GETTING SERIOUS! 😱 ART COMPETITION 2026 - SEMI FINAL ROUND 🔥",
+     "korishlar": 176993,
+     "yoshi_kun": 13.8,
+     "tezlik": 0.78,
+     "shorts": false
+    }
+   ]
+  },
+  {
+   "nom": "경제이면",
+   "obunachi": 21,
+   "videolar_14kun": [
+    {
+     "id": "URq054kZTdo",
+     "sarlavha": "직원 13명 회사가 1조 원에 팔린 이유",
+     "korishlar": 1480,
+     "yoshi_kun": 13.7,
+     "tezlik": 11.63,
+     "shorts": true
+    },
+    {
+     "id": "DXMjs3i2UNA",
+     "sarlavha": "엔지니어 1명이 1,400만 명을 맡은 회사",
+     "korishlar": 1251,
+     "yoshi_kun": 13.6,
+     "tezlik": 9.84,
+     "shorts": true
+    },
+    {
+     "id": "YxFFtD-uDCM",
+     "sarlavha": "디지털카메라를 처음 만들고 서랍에 넣은 회사",
+     "korishlar": 1069,
+     "yoshi_kun": 12.3,
+     "tezlik": 8.77,
+     "shorts": true
+    },
+    {
+     "id": "vZ0zShEAz5o",
+     "sarlavha": "세계 최초로 디지털카메라를 만들고도 망했습니다… 코닥 몰락의 전말",
+     "korishlar": 232,
+     "yoshi_kun": 12.3,
+     "tezlik": 1.9,
+     "shorts": false
+    },
+    {
+     "id": "v1ncb-TLmRc",
+     "sarlavha": "주문이 넘치는데 적자가 난 조선소",
+     "korishlar": 133,
+     "yoshi_kun": 8.7,
+     "tezlik": 1.25,
+     "shorts": true
+    },
+    {
+     "id": "yZbZ70B3e88",
+     "sarlavha": "인스타그램보다 9년 먼저 사진 공유를 가졌던 회사",
+     "korishlar": 120,
+     "yoshi_kun": 11.8,
+     "tezlik": 1,
+     "shorts": true
+    },
+    {
+     "id": "TEhnQnyhiDg",
+     "sarlavha": "조선소도 없이 배를 팔았습니다… 500원 지폐 한 장으로 시작된 정주영의 도박",
+     "korishlar": 83,
+     "yoshi_kun": 6.7,
+     "tezlik": 0.87,
+     "shorts": false
+    },
+    {
+     "id": "HA_5DCa9j48",
+     "sarlavha": "조선업은 왜 10년마다 천국과 지옥을 오갈까 | 조선업의 이면",
+     "korishlar": 78,
+     "yoshi_kun": 9.7,
+     "tezlik": 0.7,
+     "shorts": false
+    }
+   ]
   },
   {
    "nom": "Double0",
@@ -441,13 +582,13 @@
   }
  ],
  "qoidali_xulosa": [
-  "• 한국의 어제와 오늘: Shorts uzun videolardan 9.0× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
-  "• ActivMusic: eng kuchlisi «ACTIV --  Cold Glass Sight» (127.4×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
+  "• 한국의 어제와 오늘: Shorts uzun videolardan 26.1× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
+  "• ActivMusic: eng kuchlisi «Activ -- Stay Longer – Deep House Summer Vibes 🌊 Chill Beach Music 2026» (45.0×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• Vortex World: eng kuchlisi «Iron Horse – A Man Builds a Living Horse From Scrap Metal» (8.1×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
-  "🔑 Raqiblarda ko'tarilayotgan so'zlar: believe, faith, life, love, rice, motivation",
-  "📐 Viral 19 ta videoda: 2 tasida raqam, 1 tasida savol, 14 tasi Shorts; sarlavha o'rtacha 53 belgi",
-  "💡 G'oya: «A sign from God. #believe #god  #faith #reachmorepeople» (@vision-246, 24.6×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «A relationship with God can't be broken. #believe #faith  #faithforever #god» (@vision-246, 14.1×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "🔑 Raqiblarda ko'tarilayotgan so'zlar: 회사, snapdeal, 디지털카메라를, every, last, 반도체를",
+  "📐 Viral 16 ta videoda: 5 tasida raqam, 1 tasida savol, 9 tasi Shorts; sarlavha o'rtacha 34 belgi",
+  "💡 G'oya: «직원 13명 회사가 1조 원에 팔린 이유» (경제이면, 11.6×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «Behen ka Birthday 😭 Snapdeal» (HardikSoni Art &amp; Vlogs, 10.4×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
