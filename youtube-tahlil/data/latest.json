@@ -1,29 +1,21 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
- "kun": "2026-12-15",
- "yangilandi": "2026-12-15T14:59:45.851Z",
+ "kun": "2026-12-16",
+ "yangilandi": "2026-12-15T15:41:19.201Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
    "obunachi": 141,
-   "obunachi_ortishi_1kun": 1,
+   "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 12,
-   "korish_ortishi_1kun": 216,
+   "korish_ortishi_1kun": 0,
    "videolar_30kun": [
     {
      "id": "MKEdTy1p0EE",
      "sarlavha": "1975년 865만 원이던 압구정 아파트, 지금은? #shorts",
      "korishlar": 1219,
      "yoshi_kun": 2.6,
-     "tezlik": 2.47,
-     "shorts": true
-    },
-    {
-     "id": "1431lVX1opo",
-     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
-     "korishlar": 963,
-     "yoshi_kun": 3.1,
-     "tezlik": 1.81,
+     "tezlik": 2.46,
      "shorts": true
     },
     {
@@ -35,18 +27,26 @@
      "shorts": true
     },
     {
+     "id": "1431lVX1opo",
+     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
+     "korishlar": 963,
+     "yoshi_kun": 3.2,
+     "tezlik": 1.81,
+     "shorts": true
+    },
+    {
      "id": "bbwdpcJ9kvk",
      "sarlavha": "대학까지 나온 사람이 왜 지하 1천 미터 탄광으로 갔을까? #shorts",
      "korishlar": 1215,
      "yoshi_kun": 6.2,
-     "tezlik": 1.75,
+     "tezlik": 1.74,
      "shorts": true
     },
     {
      "id": "quV75eAkMms",
      "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
      "korishlar": 1250,
-     "yoshi_kun": 8.2,
+     "yoshi_kun": 8.3,
      "tezlik": 1.6,
      "shorts": true
     },
@@ -62,7 +62,7 @@
      "id": "cpeMOf1F7sg",
      "sarlavha": "독일 광부 월급 600마르크, 그때 한국에선 얼마? #shorts",
      "korishlar": 905,
-     "yoshi_kun": 5.2,
+     "yoshi_kun": 5.3,
      "tezlik": 1.39,
      "shorts": true
     },
@@ -113,7 +113,7 @@
    "obunachi": 70,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 32,
+   "korish_ortishi_1kun": 0,
    "videolar_30kun": [
     {
      "id": "i0Xh_eXN4FE",
@@ -138,7 +138,7 @@
    "obunachi": 0,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 1,
+   "korish_ortishi_1kun": 0,
    "videolar_30kun": [
     {
      "id": "w-5CAYxjP3A",
@@ -176,9 +176,9 @@
     {
      "id": "DfF0J5LkCPQ",
      "sarlavha": "물려받은 첫날 직원 7명 중 6명이 도망간 시골 양복점이 30조 제국이 된 방법 | 유니클로 야나이 다다시",
-     "korishlar": 3966,
+     "korishlar": 3977,
      "yoshi_kun": 4.5,
-     "tezlik": 2.47,
+     "tezlik": 2.48,
      "shorts": false
     },
     {
@@ -186,29 +186,29 @@
      "sarlavha": "파산 직전 포드의 수천억 인수 계약서를 찢어버린 페라리",
      "korishlar": 1975,
      "yoshi_kun": 1.5,
-     "tezlik": 1.91,
+     "tezlik": 1.9,
      "shorts": false
     },
     {
      "id": "fA8FqEdZDBY",
      "sarlavha": "캐릭터 다 뺏긴 기차 안에서 미키마우스 그린 남자의 복수",
-     "korishlar": 2354,
+     "korishlar": 2362,
      "yoshi_kun": 2.5,
-     "tezlik": 1.85,
+     "tezlik": 1.86,
      "shorts": false
     },
     {
      "id": "YQViXZRUmaY",
      "sarlavha": "화상회의 5분 만에 해고됐다가 단 5일 만에 판을 뒤집은 남자 | 샘 올트먼",
-     "korishlar": 3389,
+     "korishlar": 3393,
      "yoshi_kun": 6.5,
-     "tezlik": 1.82,
+     "tezlik": 1.83,
      "shorts": false
     },
     {
      "id": "h52Nu9dM34A",
      "sarlavha": "14살 어머니 외상 거절에 자퇴한 셔츠 심부름꾼이 세계 1위 부자가 된 이유 | 자라 아만시오 오르테가",
-     "korishlar": 2562,
+     "korishlar": 2563,
      "yoshi_kun": 5.2,
      "tezlik": 1.51,
      "shorts": false
@@ -216,25 +216,25 @@
     {
      "id": "PFneuBWDgS4",
      "sarlavha": "모두가 비웃던 7cm 넥타이 하나로 20조 명품 제국을 세운 가난한 소년 | 랄프 로렌",
-     "korishlar": 2315,
+     "korishlar": 2328,
      "yoshi_kun": 4.7,
-     "tezlik": 1.42,
+     "tezlik": 1.43,
      "shorts": false
     },
     {
      "id": "4M1miWIVU3E",
      "sarlavha": "KFC 면접 24명 중 혼자 떨어진 남자가 알리바바 세운 법",
-     "korishlar": 1274,
+     "korishlar": 1275,
      "yoshi_kun": 1.2,
-     "tezlik": 1.34,
+     "tezlik": 1.33,
      "shorts": false
     },
     {
      "id": "i0Ra67hp3zg",
      "sarlavha": "로켓 3번 폭발 후 파산 3일 전 일론 머스크의 마지막 버튼",
-     "korishlar": 1444,
+     "korishlar": 1448,
      "yoshi_kun": 2.2,
-     "tezlik": 1.2,
+     "tezlik": 1.19,
      "shorts": false
     }
    ]
@@ -251,7 +251,7 @@
     {
      "id": "yKJHUnG2UuE",
      "sarlavha": "Absolute S+ Tier Incremental",
-     "korishlar": 1075418,
+     "korishlar": 1075834,
      "yoshi_kun": 9.5,
      "tezlik": 2.95,
      "shorts": false
@@ -259,7 +259,7 @@
     {
      "id": "2tWOTJISXOU",
      "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
-     "korishlar": 490828,
+     "korishlar": 490948,
      "yoshi_kun": 8.5,
      "tezlik": 1.41,
      "shorts": false
@@ -267,15 +267,15 @@
     {
      "id": "GqcGnRu-HsA",
      "sarlavha": "I Had To Clean An Entire Planet",
-     "korishlar": 266830,
+     "korishlar": 266888,
      "yoshi_kun": 2.5,
-     "tezlik": 1.25,
+     "tezlik": 1.24,
      "shorts": false
     },
     {
      "id": "xNjH4Y0w9cM",
      "sarlavha": "I found the rarest clover in the game",
-     "korishlar": 283159,
+     "korishlar": 283531,
      "yoshi_kun": 3.5,
      "tezlik": 1.16,
      "shorts": false
@@ -283,31 +283,31 @@
     {
      "id": "je3ObAb_t0c",
      "sarlavha": "I Withered Every Last One",
-     "korishlar": 362116,
+     "korishlar": 362218,
      "yoshi_kun": 7.5,
      "tezlik": 1.09,
      "shorts": false
     },
     {
-     "id": "IiElD60sEKc",
-     "sarlavha": "One Million Ducks",
-     "korishlar": 179512,
-     "yoshi_kun": 1.5,
+     "id": "ULPDA0PhY6U",
+     "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
+     "korishlar": 118629,
+     "yoshi_kun": 0.5,
      "tezlik": 1.03,
      "shorts": false
     },
     {
-     "id": "ULPDA0PhY6U",
-     "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
-     "korishlar": 114727,
-     "yoshi_kun": 0.5,
+     "id": "IiElD60sEKc",
+     "sarlavha": "One Million Ducks",
+     "korishlar": 179527,
+     "yoshi_kun": 1.5,
      "tezlik": 1.02,
      "shorts": false
     },
     {
      "id": "DdMq1OvjTWo",
      "sarlavha": "I Literally Extinguished The Sun",
-     "korishlar": 398204,
+     "korishlar": 398242,
      "yoshi_kun": 11.5,
      "tezlik": 1.01,
      "shorts": false
@@ -321,17 +321,17 @@
     {
      "id": "F6mW16iKFdk",
      "sarlavha": "이삭토스트 그만둔 알바생들이 돌아온 이유",
-     "korishlar": 14186,
+     "korishlar": 14188,
      "yoshi_kun": 2.6,
-     "tezlik": 13.27,
+     "tezlik": 13.28,
      "shorts": true
     },
     {
      "id": "9Iq6JMH6zuk",
      "sarlavha": "이순채 덕분에 이삭토스트 점주들이 겪은 일",
-     "korishlar": 12738,
+     "korishlar": 12835,
      "yoshi_kun": 2.5,
-     "tezlik": 12.15,
+     "tezlik": 12.25,
      "shorts": true
     },
     {
@@ -345,9 +345,9 @@
     {
      "id": "CI4_Z2Ws6so",
      "sarlavha": "이삭토스트 회장이 오후 2시에 문을 연 이유",
-     "korishlar": 3091,
+     "korishlar": 3121,
      "yoshi_kun": 2.1,
-     "tezlik": 3.15,
+     "tezlik": 3.18,
      "shorts": true
     },
     {
@@ -370,7 +370,7 @@
      "id": "ey0LfNNoTbI",
      "sarlavha": "이삭토스트 회장이 손님마다 밥 먹었냐 물은 이유",
      "korishlar": 2095,
-     "yoshi_kun": 2.3,
+     "yoshi_kun": 2.4,
      "tezlik": 2.04,
      "shorts": true
     },
@@ -378,7 +378,7 @@
      "id": "ZdlinUH47fc",
      "sarlavha": "이삭토스트 회장 집에 보일러 대신 있는 것",
      "korishlar": 1185,
-     "yoshi_kun": 2.6,
+     "yoshi_kun": 2.7,
      "tezlik": 1.1,
      "shorts": true
     }
@@ -412,7 +412,7 @@
      "sarlavha": "오늘 시작! 모두의 AI, 무료로 써보세요 #Shorts",
      "korishlar": 55,
      "yoshi_kun": 0.5,
-     "tezlik": 40.01,
+     "tezlik": 39.08,
      "shorts": true
     },
     {
@@ -420,7 +420,7 @@
      "sarlavha": "매일 아침, 무료 이벤트만 모아주는 Muse",
      "korishlar": 17,
      "yoshi_kun": 3.2,
-     "tezlik": 5.77,
+     "tezlik": 5.75,
      "shorts": true
     }
    ]
@@ -432,7 +432,7 @@
     {
      "id": "51GSpi1FPjA",
      "sarlavha": "BEFORE YOU START DETOXING, STOP “INTOXICATING” YOURSELF FIRST!!!",
-     "korishlar": 28767,
+     "korishlar": 28794,
      "yoshi_kun": 4.5,
      "tezlik": 2.72,
      "shorts": false
@@ -448,7 +448,7 @@
     {
      "id": "1m_x0co8kgs",
      "sarlavha": "DO YOU UNDERSTAND THE POWER OF YOUR OWN WORDS?!",
-     "korishlar": 12275,
+     "korishlar": 12286,
      "yoshi_kun": 3.4,
      "tezlik": 1.3,
      "shorts": false
@@ -464,16 +464,16 @@
     {
      "id": "apnG2PAtZG4",
      "sarlavha": "Your words carry weight. 🗣️✨ gratitude, intention, and the power of what you speak.",
-     "korishlar": 3858,
+     "korishlar": 3998,
      "yoshi_kun": 0.8,
-     "tezlik": 0.74,
+     "tezlik": 0.76,
      "shorts": true
     },
     {
      "id": "L2HX_PFYm8k",
      "sarlavha": "FOOD IS INFORMATION! WHAT INFORMATION ARE YOU FEEDING YOUR CELLS?",
      "korishlar": 9429,
-     "yoshi_kun": 8.5,
+     "yoshi_kun": 8.6,
      "tezlik": 0.69,
      "shorts": false
     }
@@ -486,23 +486,23 @@
     {
      "id": "vBWywQ9cXGA",
      "sarlavha": "Ghar Ka khana VS 50- 60 Crore 😱",
-     "korishlar": 3804991,
-     "yoshi_kun": 6.2,
-     "tezlik": 19.55,
+     "korishlar": 3823016,
+     "yoshi_kun": 6.3,
+     "tezlik": 19.61,
      "shorts": false
     },
     {
      "id": "zTSBTswCRTo",
      "sarlavha": "2026 ART Competition WINNER 🥳 Won PS5 ",
-     "korishlar": 288105,
+     "korishlar": 290195,
      "yoshi_kun": 2.5,
-     "tezlik": 2.12,
+     "tezlik": 2.13,
      "shorts": false
     },
     {
      "id": "fFufN5vHLwg",
      "sarlavha": "Final result Of Art competition? VOTE and Win PS5",
-     "korishlar": 253822,
+     "korishlar": 254013,
      "yoshi_kun": 12.1,
      "tezlik": 1,
      "shorts": true
@@ -510,7 +510,7 @@
     {
      "id": "vrnIX3TDaCo",
      "sarlavha": "FINAL - ART COMPETITION 2026 🔥 Vote for winner || WIN - Ps5, Gaming chair, Cycle And More 😱",
-     "korishlar": 187079,
+     "korishlar": 187110,
      "yoshi_kun": 13.2,
      "tezlik": 0.71,
      "shorts": false
@@ -519,7 +519,7 @@
      "id": "DnsgJsH8qTM",
      "sarlavha": "Finally I Created My NEW CHANNEL After Hitting 5 MILLION Subscribers 🤩",
      "korishlar": 37247,
-     "yoshi_kun": 6.2,
+     "yoshi_kun": 6.3,
      "tezlik": 0.19,
      "shorts": false
     }
@@ -533,23 +533,23 @@
      "id": "gYuM2ZCnBSA",
      "sarlavha": "일본이 30년을 잃은 진짜이유 #경제 #거품",
      "korishlar": 1479,
-     "yoshi_kun": 4.1,
-     "tezlik": 29,
+     "yoshi_kun": 4.2,
+     "tezlik": 28.94,
      "shorts": true
     },
     {
      "id": "uVlQSCo_sJc",
      "sarlavha": "주가는 34년 만에 돌아왔는데 월급은 왜 그대로일까… 일본 '잃어버린 30년'의 진짜 이유",
      "korishlar": 505,
-     "yoshi_kun": 5.1,
-     "tezlik": 9.09,
+     "yoshi_kun": 5.2,
+     "tezlik": 9.08,
      "shorts": false
     },
     {
      "id": "TEhnQnyhiDg",
      "sarlavha": "\"조선소도 없는데 배를 팔았다\" 500원 지폐 한 장으로 시작된 정주영의 도박",
      "korishlar": 84,
-     "yoshi_kun": 13.1,
+     "yoshi_kun": 13.2,
      "tezlik": 1.04,
      "shorts": false
     },
@@ -580,9 +580,9 @@
     {
      "id": "HFWfFI0ld2E",
      "sarlavha": "\"0.5%p 차이가 4배로\" 한국 배터리가 중국에 밀린 진짜 이유",
-     "korishlar": 18,
-     "yoshi_kun": 1.1,
-     "tezlik": 0.59,
+     "korishlar": 16,
+     "yoshi_kun": 1.2,
+     "tezlik": 0.52,
      "shorts": false
     },
     {
@@ -607,13 +607,13 @@
   }
  ],
  "qoidali_xulosa": [
-  "• 한국의 어제와 오늘: Shorts uzun videolardan 30.8× yaxshi ishlayapti — Shorts'ni ko'paytiring; eng kuchlisi «1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts» (1.8×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
+  "• 한국의 어제와 오늘: Shorts uzun videolardan 30.8× yaxshi ishlayapti — Shorts'ni ko'paytiring; eng kuchlisi «1961년 한 사람의 1년 소득이 82달러였다고? #shorts» (1.8×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• ActivMusic: eng kuchlisi «Activ -- Stay Longer – Deep House Summer Vibes 🌊 Chill Beach Music 2026» (43.9×) — shu mavzu va sarlavha uslubida davom/seriya qiling; 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• Vortex World: eng kuchlisi «Iron Horse – A Man Builds a Living Horse From Scrap Metal» (2.4×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "🔑 Raqiblarda ko'tarilayotgan so'zlar: 이삭토스트, 이유, 이순채, 만에, 회장이",
   "📐 Viral 22 ta videoda: 8 tasida raqam, 1 tasida savol, 11 tasi Shorts; sarlavha o'rtacha 36 belgi",
-  "💡 G'oya: «오늘 시작! 모두의 AI, 무료로 써보세요 #Shorts» (선점경제, 40.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «일본이 30년을 잃은 진짜이유 #경제 #거품» (경제이면, 29.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "💡 G'oya: «오늘 시작! 모두의 AI, 무료로 써보세요 #Shorts» (선점경제, 39.1×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «일본이 30년을 잃은 진짜이유 #경제 #거품» (경제이면, 28.9×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
