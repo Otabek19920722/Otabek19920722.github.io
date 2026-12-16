@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-12-16",
- "yangilandi": "2026-12-16T09:14:30.362Z",
+ "yangilandi": "2026-12-16T09:37:25.617Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -54,7 +54,7 @@
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1183,
-     "yoshi_kun": 10.1,
+     "yoshi_kun": 10.2,
      "tezlik": 1.35,
      "shorts": true
     },
@@ -62,7 +62,7 @@
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
      "korishlar": 1133,
-     "yoshi_kun": 10.3,
+     "yoshi_kun": 10.4,
      "tezlik": 1.28,
      "shorts": true
     },
@@ -86,7 +86,7 @@
      "id": "4tkmluawUew",
      "sarlavha": "라디오는 이기고 있다고 했다… 대통령은 이미 떠났다 #shorts",
      "korishlar": 1106,
-     "yoshi_kun": 11.2,
+     "yoshi_kun": 11.3,
      "tezlik": 1.21,
      "shorts": true
     },
@@ -127,7 +127,7 @@
      "id": "D62sO1Z9AQM",
      "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
      "korishlar": 3,
-     "yoshi_kun": 24.7,
+     "yoshi_kun": 24.8,
      "tezlik": 0.03,
      "shorts": false
     }
@@ -176,7 +176,7 @@
     {
      "id": "O49HYVGf2zc",
      "sarlavha": "What's y'all favorite verse? #ESTGee",
-     "korishlar": 14735,
+     "korishlar": 14764,
      "yoshi_kun": 13.6,
      "tezlik": 1.76,
      "shorts": true
@@ -190,7 +190,7 @@
     {
      "id": "W0r_Ly4s_Jo",
      "sarlavha": "CG5 × The Living Tombstone - DON'T FRET! (Official Music Video)",
-     "korishlar": 434810,
+     "korishlar": 435287,
      "yoshi_kun": 4.4,
      "tezlik": 1.06,
      "shorts": false
@@ -198,7 +198,7 @@
     {
      "id": "0S0cOWHzSps",
      "sarlavha": "pov: you’re ordering at sparky’s from fnaf",
-     "korishlar": 606391,
+     "korishlar": 607047,
      "yoshi_kun": 11.7,
      "tezlik": 1,
      "shorts": true
@@ -206,7 +206,7 @@
     {
      "id": "Ca5iCXJIMY4",
      "sarlavha": "DON’T FRET!!!",
-     "korishlar": 63943,
+     "korishlar": 64089,
      "yoshi_kun": 2.4,
      "tezlik": 0.2,
      "shorts": true
@@ -225,7 +225,7 @@
     {
      "id": "yKJHUnG2UuE",
      "sarlavha": "Absolute S+ Tier Incremental",
-     "korishlar": 1092597,
+     "korishlar": 1093091,
      "yoshi_kun": 10.3,
      "tezlik": 2.93,
      "shorts": false
@@ -233,7 +233,7 @@
     {
      "id": "2tWOTJISXOU",
      "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
-     "korishlar": 497049,
+     "korishlar": 497200,
      "yoshi_kun": 9.3,
      "tezlik": 1.39,
      "shorts": false
@@ -241,7 +241,7 @@
     {
      "id": "ULPDA0PhY6U",
      "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
-     "korishlar": 204059,
+     "korishlar": 205146,
      "yoshi_kun": 1.3,
      "tezlik": 1.27,
      "shorts": false
@@ -249,31 +249,31 @@
     {
      "id": "GqcGnRu-HsA",
      "sarlavha": "I Had To Clean An Entire Planet",
-     "korishlar": 277160,
+     "korishlar": 277341,
      "yoshi_kun": 3.3,
-     "tezlik": 1.18,
-     "shorts": false
-    },
-    {
-     "id": "xNjH4Y0w9cM",
-     "sarlavha": "I found the rarest clover in the game",
-     "korishlar": 296305,
-     "yoshi_kun": 4.3,
-     "tezlik": 1.13,
+     "tezlik": 1.17,
      "shorts": false
     },
     {
      "id": "YMiu_Z1W-nw",
      "sarlavha": "I Had To Cut EVERY Rubber Band",
-     "korishlar": 93850,
+     "korishlar": 100027,
      "yoshi_kun": 0.3,
-     "tezlik": 1.09,
+     "tezlik": 1.14,
+     "shorts": false
+    },
+    {
+     "id": "xNjH4Y0w9cM",
+     "sarlavha": "I found the rarest clover in the game",
+     "korishlar": 296557,
+     "yoshi_kun": 4.3,
+     "tezlik": 1.13,
      "shorts": false
     },
     {
      "id": "je3ObAb_t0c",
      "sarlavha": "I Withered Every Last One",
-     "korishlar": 366697,
+     "korishlar": 366762,
      "yoshi_kun": 8.3,
      "tezlik": 1.07,
      "shorts": false
@@ -281,7 +281,7 @@
     {
      "id": "DdMq1OvjTWo",
      "sarlavha": "I Literally Extinguished The Sun",
-     "korishlar": 400685,
+     "korishlar": 400740,
      "yoshi_kun": 12.3,
      "tezlik": 1,
      "shorts": false
@@ -305,15 +305,15 @@
      "sarlavha": "Making Science Accessible (ft. Joshua Mirkin) | Predicting Productivity Part I",
      "korishlar": 1101,
      "yoshi_kun": 0.6,
-     "tezlik": 1.77,
+     "tezlik": 1.76,
      "shorts": false
     },
     {
      "id": "jK7Znhu5RIk",
      "sarlavha": "The underworld of hydrothermal vents!",
-     "korishlar": 1461,
-     "yoshi_kun": 1.4,
-     "tezlik": 1.64,
+     "korishlar": 1482,
+     "yoshi_kun": 1.5,
+     "tezlik": 1.66,
      "shorts": false
     },
     {
@@ -328,7 +328,7 @@
      "id": "KfDUNFes-wM",
      "sarlavha": "#PoetryInOcean for an egg-yolk jelly",
      "korishlar": 2995,
-     "yoshi_kun": 12.4,
+     "yoshi_kun": 12.5,
      "tezlik": 1.42,
      "shorts": false
     },
@@ -352,7 +352,7 @@
      "id": "6PxdZlOWzgM",
      "sarlavha": "Back Ashore: DDT in the Deep",
      "korishlar": 2143,
-     "yoshi_kun": 11.5,
+     "yoshi_kun": 11.6,
      "tezlik": 1.05,
      "shorts": false
     }
@@ -375,15 +375,15 @@
     {
      "id": "vBWywQ9cXGA",
      "sarlavha": "Ghar Ka khana VS 50- 60 Crore 😱",
-     "korishlar": 3971134,
+     "korishlar": 3975018,
      "yoshi_kun": 7,
-     "tezlik": 18.3,
+     "tezlik": 18.31,
      "shorts": false
     },
     {
      "id": "zTSBTswCRTo",
      "sarlavha": "2026 ART Competition WINNER 🥳 Won PS5 ",
-     "korishlar": 307204,
+     "korishlar": 307774,
      "yoshi_kun": 3.3,
      "tezlik": 1.92,
      "shorts": false
@@ -391,15 +391,15 @@
     {
      "id": "fFufN5vHLwg",
      "sarlavha": "Final result Of Art competition? VOTE and Win PS5",
-     "korishlar": 256640,
-     "yoshi_kun": 12.8,
+     "korishlar": 256752,
+     "yoshi_kun": 12.9,
      "tezlik": 0.93,
      "shorts": true
     },
     {
      "id": "vrnIX3TDaCo",
      "sarlavha": "FINAL - ART COMPETITION 2026 🔥 Vote for winner || WIN - Ps5, Gaming chair, Cycle And More 😱",
-     "korishlar": 187574,
+     "korishlar": 187560,
      "yoshi_kun": 13.9,
      "tezlik": 0.66,
      "shorts": false
@@ -407,7 +407,7 @@
     {
      "id": "DnsgJsH8qTM",
      "sarlavha": "Finally I Created My NEW CHANNEL After Hitting 5 MILLION Subscribers 🤩",
-     "korishlar": 37501,
+     "korishlar": 37507,
      "yoshi_kun": 7,
      "tezlik": 0.17,
      "shorts": false
