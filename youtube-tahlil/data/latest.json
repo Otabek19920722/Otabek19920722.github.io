@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-12-18",
- "yangilandi": "2026-12-17T23:41:05.290Z",
+ "yangilandi": "2026-12-18T00:58:32.073Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -14,8 +14,8 @@
      "id": "RaebZUew-Aw",
      "sarlavha": "조선소도 없이 4,300만 달러를 빌리러 간 남자   #한국의어제와오늘",
      "korishlar": 1023,
-     "yoshi_kun": 0.5,
-     "tezlik": 4.25,
+     "yoshi_kun": 0.6,
+     "tezlik": 4.09,
      "shorts": true
     },
     {
@@ -23,14 +23,14 @@
      "sarlavha": "1975년 865만 원이던 압구정 아파트, 지금은? #shorts",
      "korishlar": 1221,
      "yoshi_kun": 5,
-     "tezlik": 2.07,
+     "tezlik": 2.06,
      "shorts": true
     },
     {
      "id": "kwGF7V1kMDg",
      "sarlavha": "1961년 한 사람의 1년 소득이 82달러였다고? #shorts",
      "korishlar": 1173,
-     "yoshi_kun": 7.5,
+     "yoshi_kun": 7.6,
      "tezlik": 1.68,
      "shorts": true
     },
@@ -38,23 +38,23 @@
      "id": "bbwdpcJ9kvk",
      "sarlavha": "대학까지 나온 사람이 왜 지하 1천 미터 탄광으로 갔을까? #shorts",
      "korishlar": 1215,
-     "yoshi_kun": 8.5,
+     "yoshi_kun": 8.6,
      "tezlik": 1.66,
-     "shorts": true
-    },
-    {
-     "id": "1431lVX1opo",
-     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
-     "korishlar": 963,
-     "yoshi_kun": 5.5,
-     "tezlik": 1.57,
      "shorts": true
     },
     {
      "id": "quV75eAkMms",
      "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
      "korishlar": 1250,
-     "yoshi_kun": 10.6,
+     "yoshi_kun": 10.7,
+     "tezlik": 1.56,
+     "shorts": true
+    },
+    {
+     "id": "1431lVX1opo",
+     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
+     "korishlar": 963,
+     "yoshi_kun": 5.6,
      "tezlik": 1.56,
      "shorts": true
     },
@@ -62,7 +62,7 @@
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1183,
-     "yoshi_kun": 11.7,
+     "yoshi_kun": 11.8,
      "tezlik": 1.42,
      "shorts": true
     },
@@ -70,7 +70,7 @@
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
      "korishlar": 1133,
-     "yoshi_kun": 11.9,
+     "yoshi_kun": 12,
      "tezlik": 1.35,
      "shorts": true
     },
@@ -78,7 +78,7 @@
      "id": "_n6vlFWBN-E",
      "sarlavha": "다리를 끊으라는 명령 45분 뒤, 한강 인도교가 폭파됐다 #shorts",
      "korishlar": 1146,
-     "yoshi_kun": 12.9,
+     "yoshi_kun": 13,
      "tezlik": 1.32,
      "shorts": true
     },
@@ -86,7 +86,7 @@
      "id": "cpeMOf1F7sg",
      "sarlavha": "독일 광부 월급 600마르크, 그때 한국에선 얼마? #shorts",
      "korishlar": 905,
-     "yoshi_kun": 7.6,
+     "yoshi_kun": 7.7,
      "tezlik": 1.29,
      "shorts": true
     },
@@ -102,7 +102,7 @@
      "id": "iENfGyCqK9U",
      "sarlavha": "성심당은 이 배에서 시작됐습니다… 찐빵 300개, 100개는 나눔",
      "korishlar": 1039,
-     "yoshi_kun": 15.7,
+     "yoshi_kun": 15.8,
      "tezlik": 1.11,
      "shorts": true
     }
@@ -179,9 +179,17 @@
    "obunachi": 11100000,
    "videolar_14kun": [
     {
+     "id": "FmPYiJ8Xiuk",
+     "sarlavha": "baby’s first tattoo",
+     "korishlar": 159182,
+     "yoshi_kun": 0.3,
+     "tezlik": 1.07,
+     "shorts": true
+    },
+    {
      "id": "W0r_Ly4s_Jo",
      "sarlavha": "CG5 × The Living Tombstone - DON'T FRET! (Official Music Video)",
-     "korishlar": 495306,
+     "korishlar": 497221,
      "yoshi_kun": 6,
      "tezlik": 1.04,
      "shorts": false
@@ -189,24 +197,16 @@
     {
      "id": "0S0cOWHzSps",
      "sarlavha": "pov: you’re ordering at sparky’s from fnaf",
-     "korishlar": 654557,
+     "korishlar": 656716,
      "yoshi_kun": 13.3,
      "tezlik": 1,
      "shorts": true
     },
     {
-     "id": "FmPYiJ8Xiuk",
-     "sarlavha": "baby’s first tattoo",
-     "korishlar": 123565,
-     "yoshi_kun": 0.3,
-     "tezlik": 0.89,
-     "shorts": true
-    },
-    {
      "id": "Ca5iCXJIMY4",
      "sarlavha": "DON’T FRET!!!",
-     "korishlar": 83734,
-     "yoshi_kun": 4,
+     "korishlar": 84921,
+     "yoshi_kun": 4.1,
      "tezlik": 0.21,
      "shorts": true
     }
@@ -224,7 +224,7 @@
     {
      "id": "yKJHUnG2UuE",
      "sarlavha": "Absolute S+ Tier Incremental",
-     "korishlar": 1121118,
+     "korishlar": 1121865,
      "yoshi_kun": 11.9,
      "tezlik": 2.96,
      "shorts": false
@@ -232,7 +232,7 @@
     {
      "id": "YMiu_Z1W-nw",
      "sarlavha": "I Had To Cut EVERY Rubber Band",
-     "korishlar": 288138,
+     "korishlar": 290165,
      "yoshi_kun": 1.9,
      "tezlik": 1.59,
      "shorts": false
@@ -240,7 +240,7 @@
     {
      "id": "2tWOTJISXOU",
      "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
-     "korishlar": 505806,
+     "korishlar": 506428,
      "yoshi_kun": 10.9,
      "tezlik": 1.38,
      "shorts": false
@@ -248,15 +248,15 @@
     {
      "id": "ULPDA0PhY6U",
      "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
-     "korishlar": 245914,
+     "korishlar": 247144,
      "yoshi_kun": 2.9,
-     "tezlik": 1.15,
+     "tezlik": 1.14,
      "shorts": false
     },
     {
      "id": "xNjH4Y0w9cM",
      "sarlavha": "I found the rarest clover in the game",
-     "korishlar": 314288,
+     "korishlar": 315227,
      "yoshi_kun": 5.9,
      "tezlik": 1.1,
      "shorts": false
@@ -264,7 +264,7 @@
     {
      "id": "GqcGnRu-HsA",
      "sarlavha": "I Had To Clean An Entire Planet",
-     "korishlar": 289240,
+     "korishlar": 289702,
      "yoshi_kun": 4.9,
      "tezlik": 1.09,
      "shorts": false
@@ -272,7 +272,7 @@
     {
      "id": "je3ObAb_t0c",
      "sarlavha": "I Withered Every Last One",
-     "korishlar": 373204,
+     "korishlar": 373435,
      "yoshi_kun": 9.9,
      "tezlik": 1.06,
      "shorts": false
@@ -280,7 +280,7 @@
     {
      "id": "DdMq1OvjTWo",
      "sarlavha": "I Literally Extinguished The Sun",
-     "korishlar": 403901,
+     "korishlar": 404047,
      "yoshi_kun": 13.9,
      "tezlik": 1,
      "shorts": false
@@ -294,17 +294,17 @@
     {
      "id": "agMs6MMRYic",
      "sarlavha": "✨Dazzling Deepstaria! ✨",
-     "korishlar": 3819,
-     "yoshi_kun": 7.1,
-     "tezlik": 2.32,
+     "korishlar": 3929,
+     "yoshi_kun": 7.2,
+     "tezlik": 2.38,
      "shorts": false
     },
     {
      "id": "-1FOby4MIVg",
      "sarlavha": "Making Science Accessible (ft. Joshua Mirkin) | Predicting Productivity Part I",
-     "korishlar": 1782,
+     "korishlar": 1793,
      "yoshi_kun": 2.2,
-     "tezlik": 1.74,
+     "tezlik": 1.73,
      "shorts": false
     },
     {
@@ -318,8 +318,8 @@
     {
      "id": "jK7Znhu5RIk",
      "sarlavha": "The underworld of hydrothermal vents!",
-     "korishlar": 1674,
-     "yoshi_kun": 3,
+     "korishlar": 1684,
+     "yoshi_kun": 3.1,
      "tezlik": 1.43,
      "shorts": false
     },
@@ -327,7 +327,7 @@
      "id": "6PxdZlOWzgM",
      "sarlavha": "Back Ashore: DDT in the Deep",
      "korishlar": 2157,
-     "yoshi_kun": 13.1,
+     "yoshi_kun": 13.2,
      "tezlik": 1.03,
      "shorts": false
     },
@@ -344,7 +344,7 @@
      "sarlavha": "Friend of the devil (ray)",
      "korishlar": 1697,
      "yoshi_kun": 8.2,
-     "tezlik": 0.98,
+     "tezlik": 0.97,
      "shorts": false
     },
     {
@@ -371,15 +371,31 @@
      "sarlavha": "ASUS ROG Strix G16 Review | RTX 5050 Gaming, 165Hz Display & i7 14650HX!",
      "korishlar": 8,
      "yoshi_kun": 0.4,
-     "tezlik": 1.15,
+     "tezlik": 1.09,
+     "shorts": false
+    },
+    {
+     "id": "2rUlr-qzSpI",
+     "sarlavha": "Nex Playground Review | AI Motion Gaming, 4 Player Fun & 60+ Interactive Games!",
+     "korishlar": 5,
+     "yoshi_kun": 0.4,
+     "tezlik": 0.69,
      "shorts": false
     },
     {
      "id": "XssI1ntZkvE",
      "sarlavha": "Roborock Qrevo S Pro Review | 18,500Pa Suction, Hot Water Mop Washing & Smart Cleaning!",
+     "korishlar": 3,
+     "yoshi_kun": 0.4,
+     "tezlik": 0.41,
+     "shorts": false
+    },
+    {
+     "id": "fYvF-aWRebU",
+     "sarlavha": "Dell 15 DC15250 Laptop Review | Core 3 100U, 512GB SSD & Full HD Display!",
      "korishlar": 2,
      "yoshi_kun": 0.4,
-     "tezlik": 0.29,
+     "tezlik": 0.27,
      "shorts": false
     },
     {
@@ -387,15 +403,7 @@
      "sarlavha": "Bang & Olufsen Beoplay HX Review | 40 Hour Battery, Adaptive ANC & Premium Sound!",
      "korishlar": 2,
      "yoshi_kun": 0.4,
-     "tezlik": 0.29,
-     "shorts": false
-    },
-    {
-     "id": "2rUlr-qzSpI",
-     "sarlavha": "Nex Playground Review | AI Motion Gaming, 4 Player Fun & 60+ Interactive Games!",
-     "korishlar": 1,
-     "yoshi_kun": 0.4,
-     "tezlik": 0.14,
+     "tezlik": 0.27,
      "shorts": false
     },
     {
@@ -413,14 +421,6 @@
      "yoshi_kun": 0.4,
      "tezlik": 0,
      "shorts": false
-    },
-    {
-     "id": "fYvF-aWRebU",
-     "sarlavha": "Dell 15 DC15250 Laptop Review | Core 3 100U, 512GB SSD & Full HD Display!",
-     "korishlar": 0,
-     "yoshi_kun": 0.4,
-     "tezlik": 0,
-     "shorts": false
     }
    ]
   },
@@ -431,17 +431,17 @@
     {
      "id": "vBWywQ9cXGA",
      "sarlavha": "Ghar Ka khana VS 50- 60 Crore 😱",
-     "korishlar": 4233255,
+     "korishlar": 4233473,
      "yoshi_kun": 8.6,
-     "tezlik": 18.28,
+     "tezlik": 18.25,
      "shorts": false
     },
     {
      "id": "zTSBTswCRTo",
      "sarlavha": "2026 ART Competition WINNER 🥳 Won PS5 ",
-     "korishlar": 339925,
+     "korishlar": 339980,
      "yoshi_kun": 4.9,
-     "tezlik": 1.84,
+     "tezlik": 1.83,
      "shorts": false
     },
     {
@@ -449,7 +449,7 @@
      "sarlavha": "Finally I Created My NEW CHANNEL After Hitting 5 MILLION Subscribers 🤩",
      "korishlar": 38231,
      "yoshi_kun": 8.6,
-     "tezlik": 0.17,
+     "tezlik": 0.16,
      "shorts": false
     }
    ]
@@ -462,7 +462,7 @@
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "🔑 Raqiblarda ko'tarilayotgan so'zlar: predicting, productivity",
   "📐 Viral 7 ta videoda: 2 tasida raqam, 0 tasida savol, 0 tasi Shorts; sarlavha o'rtacha 42 belgi",
-  "💡 G'oya: «Ghar Ka khana VS 50- 60 Crore 😱» (HardikSoni Art &amp; Vlogs, 18.3×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «Ghar Ka khana VS 50- 60 Crore 😱» (HardikSoni Art &amp; Vlogs, 18.2×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
   "💡 G'oya: «Absolute S+ Tier Incremental» (DangerouslyFunny, 3.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
