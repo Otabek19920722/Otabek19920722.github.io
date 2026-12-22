@@ -1,52 +1,52 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
- "kun": "2026-12-21",
- "yangilandi": "2026-12-21T00:41:37.746Z",
+ "kun": "2026-12-22",
+ "yangilandi": "2026-12-22T02:12:57.684Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
    "obunachi": 147,
-   "obunachi_ortishi_1kun": 3,
-   "obunachi_ortishi_7kun": 7,
-   "korish_ortishi_1kun": 643,
+   "obunachi_ortishi_1kun": 0,
+   "obunachi_ortishi_7kun": 6,
+   "korish_ortishi_1kun": 305,
    "videolar_30kun": [
     {
      "id": "yP1m10fhHJ0",
      "sarlavha": "조선소가 아직 모래밭이었을 때 들어온 주문",
-     "korishlar": 771,
-     "yoshi_kun": 1,
-     "tezlik": 2.34,
+     "korishlar": 809,
+     "yoshi_kun": 2.1,
+     "tezlik": 1.9,
      "shorts": true
     },
     {
      "id": "RaebZUew-Aw",
      "sarlavha": "조선소도 없이 4,300만 달러를 빌리러 간 남자   #한국의어제와오늘",
      "korishlar": 1026,
-     "yoshi_kun": 3.6,
-     "tezlik": 1.88,
+     "yoshi_kun": 4.6,
+     "tezlik": 1.75,
      "shorts": true
     },
     {
      "id": "MKEdTy1p0EE",
      "sarlavha": "1975년 865만 원이던 압구정 아파트, 지금은? #shorts",
      "korishlar": 1221,
-     "yoshi_kun": 8,
-     "tezlik": 1.62,
+     "yoshi_kun": 9.1,
+     "tezlik": 1.59,
      "shorts": true
     },
     {
      "id": "kwGF7V1kMDg",
      "sarlavha": "1961년 한 사람의 1년 소득이 82달러였다고? #shorts",
      "korishlar": 1176,
-     "yoshi_kun": 10.6,
-     "tezlik": 1.4,
+     "yoshi_kun": 11.6,
+     "tezlik": 1.39,
      "shorts": true
     },
     {
      "id": "bbwdpcJ9kvk",
      "sarlavha": "대학까지 나온 사람이 왜 지하 1천 미터 탄광으로 갔을까? #shorts",
      "korishlar": 1215,
-     "yoshi_kun": 11.6,
+     "yoshi_kun": 12.6,
      "tezlik": 1.39,
      "shorts": true
     },
@@ -54,23 +54,23 @@
      "id": "quV75eAkMms",
      "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
      "korishlar": 1250,
-     "yoshi_kun": 13.7,
-     "tezlik": 1.34,
-     "shorts": true
-    },
-    {
-     "id": "1431lVX1opo",
-     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
-     "korishlar": 967,
-     "yoshi_kun": 8.6,
-     "tezlik": 1.25,
+     "yoshi_kun": 14.7,
+     "tezlik": 1.35,
      "shorts": true
     },
     {
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1183,
-     "yoshi_kun": 14.8,
+     "yoshi_kun": 15.9,
+     "tezlik": 1.24,
+     "shorts": true
+    },
+    {
+     "id": "1431lVX1opo",
+     "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
+     "korishlar": 967,
+     "yoshi_kun": 9.6,
      "tezlik": 1.23,
      "shorts": true
     },
@@ -78,15 +78,15 @@
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
      "korishlar": 1143,
-     "yoshi_kun": 15,
-     "tezlik": 1.18,
+     "yoshi_kun": 16.1,
+     "tezlik": 1.19,
      "shorts": true
     },
     {
      "id": "_n6vlFWBN-E",
      "sarlavha": "다리를 끊으라는 명령 45분 뒤, 한강 인도교가 폭파됐다 #shorts",
      "korishlar": 1146,
-     "yoshi_kun": 16,
+     "yoshi_kun": 17,
      "tezlik": 1.16,
      "shorts": true
     },
@@ -94,15 +94,15 @@
      "id": "4tkmluawUew",
      "sarlavha": "라디오는 이기고 있다고 했다… 대통령은 이미 떠났다 #shorts",
      "korishlar": 1106,
-     "yoshi_kun": 15.9,
-     "tezlik": 1.12,
+     "yoshi_kun": 17,
+     "tezlik": 1.13,
      "shorts": true
     },
     {
      "id": "cpeMOf1F7sg",
      "sarlavha": "독일 광부 월급 600마르크, 그때 한국에선 얼마? #shorts",
      "korishlar": 905,
-     "yoshi_kun": 10.6,
+     "yoshi_kun": 11.7,
      "tezlik": 1.07,
      "shorts": true
     }
@@ -111,23 +111,15 @@
   {
    "nom": "ActivMusic",
    "obunachi": 70,
-   "obunachi_ortishi_1kun": -1,
+   "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 32,
+   "korish_ortishi_1kun": 29,
    "videolar_30kun": [
     {
      "id": "i0Xh_eXN4FE",
      "sarlavha": "Activ  --  Twende — Energetic Afro House & Tribal Percussion Mix",
      "korishlar": 3,
-     "yoshi_kun": 22.1,
-     "tezlik": 0.03,
-     "shorts": false
-    },
-    {
-     "id": "D62sO1Z9AQM",
-     "sarlavha": "Midnight Whisper 🌙 Deep Chill House Music for Late Night Vibes, Study & Relax",
-     "korishlar": 3,
-     "yoshi_kun": 29.4,
+     "yoshi_kun": 23.2,
      "tezlik": 0.03,
      "shorts": false
     }
@@ -144,7 +136,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 16,
-     "yoshi_kun": 17.4,
+     "yoshi_kun": 18.5,
      "tezlik": 1,
      "shorts": false
     }
@@ -155,7 +147,7 @@
    "obunachi": 7,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 0,
+   "korish_ortishi_1kun": 4,
    "videolar_30kun": []
   }
  ],
@@ -172,25 +164,25 @@
     {
      "id": "FmPYiJ8Xiuk",
      "sarlavha": "baby’s first tattoo",
-     "korishlar": 620118,
-     "yoshi_kun": 3.3,
-     "tezlik": 1.64,
+     "korishlar": 688834,
+     "yoshi_kun": 4.4,
+     "tezlik": 1.65,
      "shorts": true
     },
     {
      "id": "W0r_Ly4s_Jo",
      "sarlavha": "CG5 × The Living Tombstone - DON'T FRET! (Official Music Video)",
-     "korishlar": 579754,
-     "yoshi_kun": 9,
+     "korishlar": 598088,
+     "yoshi_kun": 10.1,
      "tezlik": 1.03,
      "shorts": false
     },
     {
      "id": "Ca5iCXJIMY4",
      "sarlavha": "DON’T FRET!!!",
-     "korishlar": 119288,
-     "yoshi_kun": 7.1,
-     "tezlik": 0.23,
+     "korishlar": 128061,
+     "yoshi_kun": 8.1,
+     "tezlik": 0.24,
      "shorts": true
     }
    ]
@@ -207,64 +199,64 @@
     {
      "id": "YMiu_Z1W-nw",
      "sarlavha": "I Had To Cut EVERY Rubber Band",
-     "korishlar": 360045,
-     "yoshi_kun": 4.9,
-     "tezlik": 1.44,
-     "shorts": false
-    },
-    {
-     "id": "2tWOTJISXOU",
-     "sarlavha": "I Literally Burned 1,000,000,000 Billion Pieces Of Hay",
-     "korishlar": 525943,
-     "yoshi_kun": 13.9,
-     "tezlik": 1.39,
+     "korishlar": 376108,
+     "yoshi_kun": 6,
+     "tezlik": 1.45,
      "shorts": false
     },
     {
      "id": "xNjH4Y0w9cM",
      "sarlavha": "I found the rarest clover in the game",
-     "korishlar": 354736,
-     "yoshi_kun": 8.9,
-     "tezlik": 1.12,
+     "korishlar": 365828,
+     "yoshi_kun": 10,
+     "tezlik": 1.15,
      "shorts": false
     },
     {
-     "id": "ULPDA0PhY6U",
-     "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
-     "korishlar": 280857,
-     "yoshi_kun": 5.9,
-     "tezlik": 1.05,
+     "id": "h_1nwOcCKPg",
+     "sarlavha": "I Was Told To Drain The Water",
+     "korishlar": 142331,
+     "yoshi_kun": 1,
+     "tezlik": 1.14,
      "shorts": false
     },
     {
      "id": "je3ObAb_t0c",
      "sarlavha": "I Withered Every Last One",
-     "korishlar": 381657,
-     "yoshi_kun": 12.9,
+     "korishlar": 384210,
+     "yoshi_kun": 14,
+     "tezlik": 1.05,
+     "shorts": false
+    },
+    {
+     "id": "ULPDA0PhY6U",
+     "sarlavha": "$100,000,000,000,000,000,000,000,000,000",
+     "korishlar": 288006,
+     "yoshi_kun": 7,
      "tezlik": 1.04,
      "shorts": false
     },
     {
      "id": "GqcGnRu-HsA",
      "sarlavha": "I Had To Clean An Entire Planet",
-     "korishlar": 303359,
-     "yoshi_kun": 7.9,
-     "tezlik": 1.01,
+     "korishlar": 305224,
+     "yoshi_kun": 9,
+     "tezlik": 1,
      "shorts": false
     },
     {
      "id": "nUhDJe7awUI",
      "sarlavha": "This Is Completely Backwards",
-     "korishlar": 171465,
-     "yoshi_kun": 1.9,
-     "tezlik": 1,
+     "korishlar": 188268,
+     "yoshi_kun": 3,
+     "tezlik": 0.96,
      "shorts": false
     },
     {
      "id": "nJKkKrOHDkk",
      "sarlavha": "I Have To Find The Lost Bitcoin Amongst 7,000,000 Trash",
-     "korishlar": 122211,
-     "yoshi_kun": 0.9,
+     "korishlar": 159367,
+     "yoshi_kun": 2,
      "tezlik": 0.96,
      "shorts": false
     }
@@ -277,57 +269,49 @@
     {
      "id": "agMs6MMRYic",
      "sarlavha": "✨Dazzling Deepstaria! ✨",
-     "korishlar": 4444,
-     "yoshi_kun": 10.2,
-     "tezlik": 2.45,
+     "korishlar": 4497,
+     "yoshi_kun": 11.2,
+     "tezlik": 2.42,
      "shorts": false
     },
     {
      "id": "6s40P5imjck",
      "sarlavha": "Equatorial Atlantic Oxygen Dynamics | Predicting Productivity Part I",
-     "korishlar": 2945,
-     "yoshi_kun": 12.1,
-     "tezlik": 1.52,
+     "korishlar": 2978,
+     "yoshi_kun": 13.2,
+     "tezlik": 1.5,
      "shorts": false
     },
     {
      "id": "Q7L24C-N8tI",
      "sarlavha": "Finding Connection, Memory, and the Sacred Sea (ft. Lídia Lisboa) | Artist-at-Sea",
-     "korishlar": 1721,
-     "yoshi_kun": 3.2,
-     "tezlik": 1.5,
+     "korishlar": 1792,
+     "yoshi_kun": 4.3,
+     "tezlik": 1.42,
      "shorts": false
     },
     {
      "id": "-1FOby4MIVg",
      "sarlavha": "Making Science Accessible (ft. Joshua Mirkin) | Predicting Productivity Part I",
-     "korishlar": 2030,
-     "yoshi_kun": 5.2,
-     "tezlik": 1.46,
+     "korishlar": 2080,
+     "yoshi_kun": 6.3,
+     "tezlik": 1.41,
      "shorts": false
     },
     {
      "id": "jK7Znhu5RIk",
      "sarlavha": "The underworld of hydrothermal vents!",
-     "korishlar": 1844,
-     "yoshi_kun": 6.1,
-     "tezlik": 1.25,
-     "shorts": false
-    },
-    {
-     "id": "Nv_XG0-47cY",
-     "sarlavha": "Back Ashore: Seamounts",
-     "korishlar": 2003,
-     "yoshi_kun": 13.7,
-     "tezlik": 0.98,
+     "korishlar": 1886,
+     "yoshi_kun": 7.1,
+     "tezlik": 1.22,
      "shorts": false
     },
     {
      "id": "acUXRzhyNMA",
      "sarlavha": "Friend of the devil (ray)",
-     "korishlar": 1734,
-     "yoshi_kun": 11.2,
-     "tezlik": 0.92,
+     "korishlar": 1741,
+     "yoshi_kun": 12.3,
+     "tezlik": 0.9,
      "shorts": false
     }
    ]
@@ -342,59 +326,67 @@
    "obunachi": 125,
    "videolar_14kun": [
     {
+     "id": "9Z6vm6rmR2E",
+     "sarlavha": "Sonos Move 2 Review | 24 Hour Battery, Powerful Stereo Sound & IP56 Durability!",
+     "korishlar": 27,
+     "yoshi_kun": 0.4,
+     "tezlik": 3.63,
+     "shorts": false
+    },
+    {
      "id": "KAXKzpHUkCA",
      "sarlavha": "ASUS ROG Strix G16 Review | RTX 5050 Gaming, 165Hz Display & i7 14650HX!",
-     "korishlar": 50,
-     "yoshi_kun": 3.4,
-     "tezlik": 3.2,
+     "korishlar": 60,
+     "yoshi_kun": 4.5,
+     "tezlik": 3.15,
      "shorts": false
     },
     {
      "id": "2rUlr-qzSpI",
      "sarlavha": "Nex Playground Review | AI Motion Gaming, 4 Player Fun & 60+ Interactive Games!",
-     "korishlar": 22,
-     "yoshi_kun": 3.4,
-     "tezlik": 1.41,
+     "korishlar": 23,
+     "yoshi_kun": 4.5,
+     "tezlik": 1.21,
+     "shorts": false
+    },
+    {
+     "id": "xhK8QXOHK1Q",
+     "sarlavha": "Yamaha P71 Digital Piano Review | 88 Weighted Keys & Realistic Yamaha Piano Sound!",
+     "korishlar": 7,
+     "yoshi_kun": 0.4,
+     "tezlik": 0.94,
      "shorts": false
     },
     {
      "id": "L1LmVy4sEH0",
      "sarlavha": "Bang & Olufsen Beoplay HX Review | 40 Hour Battery, Adaptive ANC & Premium Sound!",
-     "korishlar": 15,
-     "yoshi_kun": 3.4,
-     "tezlik": 0.96,
+     "korishlar": 16,
+     "yoshi_kun": 4.5,
+     "tezlik": 0.84,
+     "shorts": false
+    },
+    {
+     "id": "10o-zgZs7FE",
+     "sarlavha": "Samsung 55 Inch The Frame LS03HE Review | 2026 QLED 4K, 144Hz & Art Mode!",
+     "korishlar": 6,
+     "yoshi_kun": 0.4,
+     "tezlik": 0.8,
+     "shorts": false
+    },
+    {
+     "id": "m-s7AYQ2Xtk",
+     "sarlavha": "Klipsch AW 650 Review | 340W Peak Outdoor Speakers with 95dB Sensitivity!",
+     "korishlar": 6,
+     "yoshi_kun": 0.4,
+     "tezlik": 0.8,
      "shorts": false
     },
     {
      "id": "fYvF-aWRebU",
      "sarlavha": "Dell 15 DC15250 Laptop Review | Core 3 100U, 512GB SSD & Full HD Display!",
-     "korishlar": 11,
-     "yoshi_kun": 3.4,
-     "tezlik": 0.7,
-     "shorts": false
-    },
-    {
-     "id": "XssI1ntZkvE",
-     "sarlavha": "Roborock Qrevo S Pro Review | 18,500Pa Suction, Hot Water Mop Washing & Smart Cleaning!",
-     "korishlar": 6,
-     "yoshi_kun": 3.4,
-     "tezlik": 0.38,
-     "shorts": false
-    },
-    {
-     "id": "IbN1YolwHj4",
-     "sarlavha": "Gskyer 130EQ Telescope Review | 130mm Optics, 390X Magnification & Deep Sky Stargazing!",
-     "korishlar": 6,
-     "yoshi_kun": 3.4,
-     "tezlik": 0.38,
-     "shorts": false
-    },
-    {
-     "id": "lh5vGhA7Yd4",
-     "sarlavha": "iRestore LED Face Mask Review | 360 LEDs, Red Light & Triple Wavelength Skincare Technology!",
-     "korishlar": 2,
-     "yoshi_kun": 3.4,
-     "tezlik": 0.13,
+     "korishlar": 13,
+     "yoshi_kun": 4.5,
+     "tezlik": 0.68,
      "shorts": false
     }
    ]
@@ -406,37 +398,38 @@
     {
      "id": "vBWywQ9cXGA",
      "sarlavha": "Ghar Ka khana VS 50- 60 Crore 😱",
-     "korishlar": 4570624,
-     "yoshi_kun": 11.6,
-     "tezlik": 18.09,
+     "korishlar": 4636720,
+     "yoshi_kun": 12.7,
+     "tezlik": 17.9,
      "shorts": false
     },
     {
      "id": "zTSBTswCRTo",
      "sarlavha": "2026 ART Competition WINNER 🥳 Won PS5 ",
-     "korishlar": 376988,
-     "yoshi_kun": 7.9,
-     "tezlik": 1.74,
+     "korishlar": 385105,
+     "yoshi_kun": 9,
+     "tezlik": 1.71,
      "shorts": false
     },
     {
      "id": "DnsgJsH8qTM",
      "sarlavha": "Finally I Created My NEW CHANNEL After Hitting 5 MILLION Subscribers 🤩",
-     "korishlar": 39321,
-     "yoshi_kun": 11.6,
-     "tezlik": 0.16,
+     "korishlar": 39596,
+     "yoshi_kun": 12.7,
+     "tezlik": 0.15,
      "shorts": false
     }
    ]
   }
  ],
  "qoidali_xulosa": [
-  "• 한국의 어제와 오늘: Shorts uzun videolardan 20.0× yaxshi ishlayapti — Shorts'ni ko'paytiring; eng kuchlisi «조선소도 없이 4,300만 달러를 빌리러 간 남자   #한국의어제와오늘» (1.9×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
-  "• ActivMusic: eng kuchlisi «Activ -- Stay Longer – Deep House Summer Vibes 🌊 Chill Beach Music 2026» (43.7×) — shu mavzu va sarlavha uslubida davom/seriya qiling; 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
+  "• 한국의 어제와 오늘: Shorts uzun videolardan 12.9× yaxshi ishlayapti — Shorts'ni ko'paytiring.",
+  "• ActivMusic: eng kuchlisi «Activ -- Stay Longer – Deep House Summer Vibes 🌊 Chill Beach Music 2026» (43.6×) — shu mavzu va sarlavha uslubida davom/seriya qiling; 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• Vortex World: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
-  "📐 Viral 7 ta videoda: 3 tasida raqam, 0 tasida savol, 1 tasi Shorts; sarlavha o'rtacha 47 belgi",
-  "💡 G'oya: «Ghar Ka khana VS 50- 60 Crore 😱» (HardikSoni Art &amp; Vlogs, 18.1×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «ASUS ROG Strix G16 Review | RTX 5050 Gaming, 165Hz Display &amp; i7 14650HX!» (Toasty Tech, 3.2×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "🔑 Raqiblarda ko'tarilayotgan so'zlar: review",
+  "📐 Viral 7 ta videoda: 4 tasida raqam, 0 tasida savol, 1 tasi Shorts; sarlavha o'rtacha 47 belgi",
+  "💡 G'oya: «Ghar Ka khana VS 50- 60 Crore 😱» (HardikSoni Art &amp; Vlogs, 17.9×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «Sonos Move 2 Review | 24 Hour Battery, Powerful Stereo Sound &amp; IP56 Durability!» (Toasty Tech, 3.6×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
