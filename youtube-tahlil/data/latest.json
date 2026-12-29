@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2026-12-29",
- "yangilandi": "2026-12-29T03:03:05.117Z",
+ "yangilandi": "2026-12-29T03:58:17.261Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -14,7 +14,7 @@
      "id": "MKEdTy1p0EE",
      "sarlavha": "1975년 865만 원이던 압구정 아파트, 지금은? #shorts",
      "korishlar": 1222,
-     "yoshi_kun": 16.1,
+     "yoshi_kun": 16.2,
      "tezlik": 1.78,
      "shorts": true
     },
@@ -55,15 +55,15 @@
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1183,
      "yoshi_kun": 22.9,
-     "tezlik": 1.49,
+     "tezlik": 1.5,
      "shorts": true
     },
     {
      "id": "yP1m10fhHJ0",
      "sarlavha": "조선소가 아직 모래밭이었을 때 들어온 주문",
      "korishlar": 808,
-     "yoshi_kun": 9.1,
-     "tezlik": 1.47,
+     "yoshi_kun": 9.2,
+     "tezlik": 1.48,
      "shorts": true
     },
     {
@@ -86,7 +86,7 @@
      "id": "1431lVX1opo",
      "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
      "korishlar": 970,
-     "yoshi_kun": 16.6,
+     "yoshi_kun": 16.7,
      "tezlik": 1.39,
      "shorts": true
     },
@@ -102,7 +102,7 @@
      "id": "cpeMOf1F7sg",
      "sarlavha": "독일 광부 월급 600마르크, 그때 한국에선 얼마? #shorts",
      "korishlar": 905,
-     "yoshi_kun": 18.7,
+     "yoshi_kun": 18.8,
      "tezlik": 1.24,
      "shorts": true
     }
@@ -145,12 +145,12 @@
  "raqiblar": [
   {
    "nom": "Koala Moon - Kids Bedtime Stories",
-   "obunachi": 299000,
+   "obunachi": 300000,
    "videolar_14kun": [
     {
      "id": "IIASlL7v7kE",
      "sarlavha": "They Taste Sooo Good 😛 Magical Bedtime Story for Kids💤",
-     "korishlar": 76784,
+     "korishlar": 77480,
      "yoshi_kun": 6.4,
      "tezlik": 1,
      "shorts": false
@@ -158,15 +158,15 @@
     {
      "id": "L69kSp7HSkI",
      "sarlavha": "Step into Christmas Dreamland🎄 Magical Bedtime Stories for Kids 💤",
-     "korishlar": 94813,
+     "korishlar": 94911,
      "yoshi_kun": 13.4,
-     "tezlik": 0.92,
+     "tezlik": 0.91,
      "shorts": false
     },
     {
      "id": "lVLTNw_ZSDM",
      "sarlavha": "The Sneaky Veg 🥕 Calming Bedtime Story for Kids 💤",
-     "korishlar": 42275,
+     "korishlar": 42390,
      "yoshi_kun": 8.4,
      "tezlik": 0.49,
      "shorts": false
@@ -174,9 +174,9 @@
     {
      "id": "R0EwZcuJdA4",
      "sarlavha": "Sleepy Safari Bedtime Story 🐘 Gentle, Cozy & Safe for Kids 😴 Hector & Sunny",
-     "korishlar": 17543,
+     "korishlar": 18157,
      "yoshi_kun": 1.4,
-     "tezlik": 0.42,
+     "tezlik": 0.43,
      "shorts": false
     }
    ]
@@ -188,7 +188,7 @@
     {
      "id": "Cu2Le1GsOzM",
      "sarlavha": "Krillion But Every Plankton = Punishment",
-     "korishlar": 3998056,
+     "korishlar": 4016792,
      "yoshi_kun": 3.6,
      "tezlik": 6.21,
      "shorts": false
@@ -196,15 +196,15 @@
     {
      "id": "yrFqwmob69A",
      "sarlavha": "Commanding An Army Of Shapes [We March As One]",
-     "korishlar": 1504211,
+     "korishlar": 1526087,
      "yoshi_kun": 1.7,
-     "tezlik": 3.16,
+     "tezlik": 3.18,
      "shorts": false
     },
     {
      "id": "ixVHO27p7kc",
      "sarlavha": "I Hosted A Song Battle With My Chat…",
-     "korishlar": 1875942,
+     "korishlar": 1878905,
      "yoshi_kun": 8.5,
      "tezlik": 2.06,
      "shorts": false
@@ -212,15 +212,15 @@
     {
      "id": "S8uSxARUZd8",
      "sarlavha": "We Played Beerio Kart... It Got Out Of Hand.",
-     "korishlar": 1566958,
-     "yoshi_kun": 10.4,
+     "korishlar": 1569454,
+     "yoshi_kun": 10.5,
      "tezlik": 1.58,
      "shorts": false
     },
     {
      "id": "TjQUCBf4YeI",
      "sarlavha": "Which Passenger Is The Imposter?? [Metro Anomaly]",
-     "korishlar": 1100703,
+     "korishlar": 1103074,
      "yoshi_kun": 6.6,
      "tezlik": 1.34,
      "shorts": false
@@ -228,7 +228,7 @@
     {
      "id": "gyx56EBuBP8",
      "sarlavha": "The Most Disturbed Family Horror Imaginable [Family Manners]",
-     "korishlar": 679774,
+     "korishlar": 685857,
      "yoshi_kun": 2.2,
      "tezlik": 1.29,
      "shorts": false
@@ -236,16 +236,16 @@
     {
      "id": "s8p8kppJ9M4",
      "sarlavha": "The TwitchCon Rocket League Event...",
-     "korishlar": 168174,
+     "korishlar": 176360,
      "yoshi_kun": 0.6,
-     "tezlik": 0.55,
+     "tezlik": 0.56,
      "shorts": false
     },
     {
      "id": "305HSI4TMFo",
      "sarlavha": "The End Of GTA VI... [Ep. 9/9]",
-     "korishlar": 307570,
-     "yoshi_kun": 7.4,
+     "korishlar": 308168,
+     "yoshi_kun": 7.5,
      "tezlik": 0.36,
      "shorts": false
     }
@@ -258,15 +258,15 @@
     {
      "id": "9CJIxYMtGbc",
      "sarlavha": "Cop Discovers His Missing Daughter's Body Decomposing In His Apartment",
-     "korishlar": 4143231,
-     "yoshi_kun": 3.3,
+     "korishlar": 4176057,
+     "yoshi_kun": 3.4,
      "tezlik": 0.99,
      "shorts": false
     },
     {
      "id": "iFM8G1YjG9s",
      "sarlavha": "Cops Discover Daughters Locked Up With Mother's Dead Body",
-     "korishlar": 3143564,
+     "korishlar": 3145387,
      "yoshi_kun": 10.3,
      "tezlik": 0.48,
      "shorts": false
@@ -280,7 +280,7 @@
     {
      "id": "YMiu_Z1W-nw",
      "sarlavha": "I Had To Cut EVERY Rubber Band",
-     "korishlar": 423734,
+     "korishlar": 423928,
      "yoshi_kun": 13,
      "tezlik": 1.48,
      "shorts": false
@@ -288,7 +288,7 @@
     {
      "id": "oWLWIKzHl7o",
      "sarlavha": "I Got Paid To Destroy The Earth With A Giant Laser",
-     "korishlar": 319254,
+     "korishlar": 319820,
      "yoshi_kun": 7,
      "tezlik": 1.43,
      "shorts": false
@@ -296,7 +296,7 @@
     {
      "id": "hZAbDE_yiw8",
      "sarlavha": "I Had To Destroy Entire Planets",
-     "korishlar": 254011,
+     "korishlar": 254601,
      "yoshi_kun": 5,
      "tezlik": 1.3,
      "shorts": false
@@ -304,7 +304,7 @@
     {
      "id": "e71wiIYbMvY",
      "sarlavha": "An Entire Planet Of Carrots",
-     "korishlar": 163030,
+     "korishlar": 164112,
      "yoshi_kun": 2,
      "tezlik": 1.2,
      "shorts": false
@@ -312,7 +312,7 @@
     {
      "id": "69q128P5tzk",
      "sarlavha": "I Used Absurd Weapons To Obliterate Animals",
-     "korishlar": 178792,
+     "korishlar": 179039,
      "yoshi_kun": 4,
      "tezlik": 1,
      "shorts": false
@@ -320,7 +320,7 @@
     {
      "id": "h_1nwOcCKPg",
      "sarlavha": "I Was Told To Drain The Water",
-     "korishlar": 222509,
+     "korishlar": 222629,
      "yoshi_kun": 8,
      "tezlik": 0.94,
      "shorts": false
@@ -328,7 +328,7 @@
     {
      "id": "nUhDJe7awUI",
      "sarlavha": "This Is Completely Backwards",
-     "korishlar": 234092,
+     "korishlar": 234227,
      "yoshi_kun": 10,
      "tezlik": 0.91,
      "shorts": false
@@ -336,7 +336,7 @@
     {
      "id": "Fz9U3J-PpEo",
      "sarlavha": "This Is The Content You Wanna See",
-     "korishlar": 187063,
+     "korishlar": 187269,
      "yoshi_kun": 6,
      "tezlik": 0.89,
      "shorts": false
@@ -350,9 +350,9 @@
     {
      "id": "FT4-mpgmkl4",
      "sarlavha": "Akili in Lala Land #preschoollearning #kidslearningvideos",
-     "korishlar": 46059,
+     "korishlar": 46056,
      "yoshi_kun": 6.8,
-     "tezlik": 2.53,
+     "tezlik": 2.52,
      "shorts": false
     },
     {
@@ -360,21 +360,21 @@
      "sarlavha": "Sharing is caring | Akili and Me #preschoollearning #kidslearningvideos",
      "korishlar": 39326,
      "yoshi_kun": 5.8,
-     "tezlik": 2.29,
+     "tezlik": 2.28,
      "shorts": false
     },
     {
      "id": "xvdOUqBXKy4",
      "sarlavha": "Why Washing Our Hands Is So Important! | Akili and Me #preschoollearning #kidslearningvideos",
-     "korishlar": 32098,
+     "korishlar": 32161,
      "yoshi_kun": 4.8,
-     "tezlik": 2.02,
+     "tezlik": 2.01,
      "shorts": false
     },
     {
      "id": "A3bJqR1y9tI",
      "sarlavha": "Can you say your ABCs? Learn the Alphabet with Akili! #preschoollearning #kidslearningvideos",
-     "korishlar": 42348,
+     "korishlar": 42413,
      "yoshi_kun": 13.8,
      "tezlik": 1.75,
      "shorts": false
@@ -382,15 +382,15 @@
     {
      "id": "ROUhEaBBwAI",
      "sarlavha": "Akili and her flying shoes in Lala Land #kidslearning #PreschoolLearning",
-     "korishlar": 33388,
-     "yoshi_kun": 12.7,
+     "korishlar": 33554,
+     "yoshi_kun": 12.8,
      "tezlik": 1.42,
      "shorts": false
     },
     {
      "id": "thI7Y-leltI",
      "sarlavha": "Akili Makes a New Friend! | Helping Mr Cloud Feel Happy Again #preschoollearning #kidslearningvideos",
-     "korishlar": 23848,
+     "korishlar": 23982,
      "yoshi_kun": 11.8,
      "tezlik": 1.05,
      "shorts": false
@@ -398,7 +398,7 @@
     {
      "id": "z0L8q8J_cKA",
      "sarlavha": "The benefits of exercising! | Akili and Me #kidslearning #PreschoolLearning",
-     "korishlar": 15857,
+     "korishlar": 15875,
      "yoshi_kun": 7.6,
      "tezlik": 0.83,
      "shorts": false
@@ -406,9 +406,9 @@
     {
      "id": "wh5FWuE1szE",
      "sarlavha": "Akili's Bedtime Routine #preschoollearning #kidslearningvideos",
-     "korishlar": 4440,
+     "korishlar": 4574,
      "yoshi_kun": 0.8,
-     "tezlik": 0.57,
+     "tezlik": 0.58,
      "shorts": true
     }
    ]
@@ -420,55 +420,55 @@
     {
      "id": "g_cxuI6UtiI",
      "sarlavha": "This apocalypse is a movie (Project Zomboid)",
-     "korishlar": 98760,
-     "yoshi_kun": 3.3,
+     "korishlar": 99225,
+     "yoshi_kun": 3.4,
      "tezlik": 1.48,
      "shorts": false
     },
     {
      "id": "I4vgGzxrDC4",
      "sarlavha": "Imagine if you will, Jeff (Towers of Babble)",
-     "korishlar": 67780,
-     "yoshi_kun": 1.4,
+     "korishlar": 68272,
+     "yoshi_kun": 1.5,
      "tezlik": 1.43,
      "shorts": false
     },
     {
      "id": "SrAWBL01m9A",
      "sarlavha": "bro is working on his post collapse goodreads (Project Zomboid)",
-     "korishlar": 64516,
-     "yoshi_kun": 1.3,
+     "korishlar": 65235,
+     "yoshi_kun": 1.4,
      "tezlik": 1.4,
      "shorts": false
     },
     {
      "id": "BZqsYC-soE0",
      "sarlavha": "I've been working on my qigong (Towers of Babble)",
-     "korishlar": 78370,
-     "yoshi_kun": 2.4,
-     "tezlik": 1.34,
+     "korishlar": 78563,
+     "yoshi_kun": 2.5,
+     "tezlik": 1.33,
      "shorts": false
     },
     {
      "id": "hfWjdYuNfBk",
      "sarlavha": "Some words are too powerful (Towers of Babble)",
-     "korishlar": 122371,
-     "yoshi_kun": 8.4,
+     "korishlar": 122439,
+     "yoshi_kun": 8.5,
      "tezlik": 1.27,
      "shorts": false
     },
     {
      "id": "Vu6r6uulf8c",
      "sarlavha": "Collect wood (Towers of Babble)",
-     "korishlar": 34187,
-     "yoshi_kun": 0.4,
-     "tezlik": 1.18,
+     "korishlar": 36445,
+     "yoshi_kun": 0.5,
+     "tezlik": 1.21,
      "shorts": false
     },
     {
      "id": "IAv1De0e04Q",
      "sarlavha": "Top five answers on the board (Miscellaneous)",
-     "korishlar": 92541,
+     "korishlar": 92821,
      "yoshi_kun": 5.4,
      "tezlik": 1.15,
      "shorts": false
@@ -476,8 +476,8 @@
     {
      "id": "jK8DjtxIEaE",
      "sarlavha": "Of course, it's responsible for the photoelectric effect (Towers of Babble)",
-     "korishlar": 85083,
-     "yoshi_kun": 4.4,
+     "korishlar": 85188,
+     "yoshi_kun": 4.5,
      "tezlik": 1.14,
      "shorts": false
     }
@@ -490,7 +490,7 @@
     {
      "id": "CU5-suvoRO4",
      "sarlavha": "Ocean, Jungle & Space Trip! 🌊🚀 | Imagination and Adventure for Kids | ABCmouse Backpack Adventures 🎒",
-     "korishlar": 134357,
+     "korishlar": 135386,
      "yoshi_kun": 10.7,
      "tezlik": 0.48,
      "shorts": false
@@ -498,7 +498,7 @@
     {
      "id": "aNhk-dBWOyM",
      "sarlavha": "Bot's Big Heart ❤️🤖 | How the Heart Works for Kids | ABCmouse",
-     "korishlar": 6160,
+     "korishlar": 6218,
      "yoshi_kun": 3.7,
      "tezlik": 0.03,
      "shorts": false
