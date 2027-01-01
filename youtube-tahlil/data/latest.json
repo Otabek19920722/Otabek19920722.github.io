@@ -1,109 +1,109 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
- "kun": "2026-12-31",
- "yangilandi": "2026-12-31T01:54:50.536Z",
+ "kun": "2027-01-01",
+ "yangilandi": "2027-01-01T01:27:21.283Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
-   "obunachi": 147,
-   "obunachi_ortishi_1kun": 0,
-   "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 73,
+   "obunachi": 151,
+   "obunachi_ortishi_1kun": 4,
+   "obunachi_ortishi_7kun": 4,
+   "korish_ortishi_1kun": 142,
    "videolar_30kun": [
+    {
+     "id": "oAb_1DiKRbU",
+     "sarlavha": "대마도가 경상도였던 적이 있다? #shorts",
+     "korishlar": 1445,
+     "yoshi_kun": 0.7,
+     "tezlik": 11.45,
+     "shorts": true
+    },
     {
      "id": "MKEdTy1p0EE",
      "sarlavha": "1975년 865만 원이던 압구정 아파트, 지금은? #shorts",
      "korishlar": 1222,
-     "yoshi_kun": 18.1,
-     "tezlik": 2.19,
+     "yoshi_kun": 19.1,
+     "tezlik": 2.56,
      "shorts": true
     },
     {
      "id": "RaebZUew-Aw",
      "sarlavha": "조선소도 없이 4,300만 달러를 빌리러 간 남자   #한국의어제와오늘",
      "korishlar": 1026,
-     "yoshi_kun": 13.6,
-     "tezlik": 2.06,
+     "yoshi_kun": 14.6,
+     "tezlik": 2.39,
      "shorts": true
     },
     {
      "id": "bbwdpcJ9kvk",
      "sarlavha": "대학까지 나온 사람이 왜 지하 1천 미터 탄광으로 갔을까? #shorts",
      "korishlar": 1215,
-     "yoshi_kun": 21.6,
-     "tezlik": 2.03,
+     "yoshi_kun": 22.6,
+     "tezlik": 2.38,
      "shorts": true
     },
     {
      "id": "quV75eAkMms",
      "sarlavha": "우리에겐 큰돈, 세계에선 싼 돈… 중동 붐의 비밀 #shorts",
-     "korishlar": 1250,
-     "yoshi_kun": 23.7,
-     "tezlik": 2.01,
+     "korishlar": 1251,
+     "yoshi_kun": 24.7,
+     "tezlik": 2.36,
      "shorts": true
     },
     {
      "id": "kwGF7V1kMDg",
      "sarlavha": "1961년 한 사람의 1년 소득이 82달러였다고? #shorts",
      "korishlar": 1176,
-     "yoshi_kun": 20.6,
-     "tezlik": 2,
+     "yoshi_kun": 21.6,
+     "tezlik": 2.34,
      "shorts": true
     },
     {
      "id": "POFAvLGf5Ao",
      "sarlavha": "월급 420달러, 국내의 3.65배였던 중동 건설 근로자 #shorts",
      "korishlar": 1183,
-     "yoshi_kun": 24.8,
-     "tezlik": 1.87,
+     "yoshi_kun": 25.8,
+     "tezlik": 2.19,
      "shorts": true
     },
     {
      "id": "KEO0JK62eGA",
      "sarlavha": "사우디 간 아버지들, 월급은 얼마였을까? #shorts",
      "korishlar": 1143,
-     "yoshi_kun": 25,
-     "tezlik": 1.8,
+     "yoshi_kun": 26,
+     "tezlik": 2.11,
      "shorts": true
     },
     {
      "id": "yP1m10fhHJ0",
      "sarlavha": "조선소가 아직 모래밭이었을 때 들어온 주문",
-     "korishlar": 808,
-     "yoshi_kun": 11.1,
-     "tezlik": 1.76,
+     "korishlar": 809,
+     "yoshi_kun": 12,
+     "tezlik": 2.04,
      "shorts": true
     },
     {
      "id": "1431lVX1opo",
      "sarlavha": "1975년에 월급 300만 원이면 쌀이 몇 가마? #shorts",
      "korishlar": 970,
-     "yoshi_kun": 18.6,
-     "tezlik": 1.72,
-     "shorts": true
-    },
-    {
-     "id": "4tkmluawUew",
-     "sarlavha": "라디오는 이기고 있다고 했다… 대통령은 이미 떠났다 #shorts",
-     "korishlar": 1106,
-     "yoshi_kun": 25.9,
-     "tezlik": 1.72,
+     "yoshi_kun": 19.6,
+     "tezlik": 2.01,
      "shorts": true
     },
     {
      "id": "cpeMOf1F7sg",
      "sarlavha": "독일 광부 월급 600마르크, 그때 한국에선 얼마? #shorts",
      "korishlar": 905,
-     "yoshi_kun": 20.7,
-     "tezlik": 1.54,
+     "yoshi_kun": 21.7,
+     "tezlik": 1.8,
      "shorts": true
     },
     {
      "id": "HYsqsE7mrhQ",
      "sarlavha": "1위 시장 자리를 내준 안전 불안",
      "korishlar": 452,
-     "yoshi_kun": 7.6,
-     "tezlik": 1.15,
+     "yoshi_kun": 8.6,
+     "tezlik": 1.3,
      "shorts": true
     }
    ]
@@ -113,7 +113,7 @@
    "obunachi": 70,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 23,
+   "korish_ortishi_1kun": 20,
    "videolar_30kun": []
   },
   {
@@ -127,7 +127,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 16,
-     "yoshi_kun": 27.5,
+     "yoshi_kun": 28.4,
      "tezlik": 1,
      "shorts": false
     }
@@ -138,7 +138,7 @@
    "obunachi": 7,
    "obunachi_ortishi_1kun": 0,
    "obunachi_ortishi_7kun": 0,
-   "korish_ortishi_1kun": 1,
+   "korish_ortishi_1kun": 0,
    "videolar_30kun": []
   }
  ],
@@ -150,70 +150,70 @@
   },
   {
    "nom": "Joe Bart Games",
-   "obunachi": 3000000,
+   "obunachi": 3010000,
    "videolar_14kun": [
     {
      "id": "Cu2Le1GsOzM",
      "sarlavha": "Krillion But Every Plankton = Punishment",
-     "korishlar": 4672867,
-     "yoshi_kun": 5.5,
-     "tezlik": 5.33,
+     "korishlar": 4946154,
+     "yoshi_kun": 6.5,
+     "tezlik": 5.85,
      "shorts": false
     },
     {
      "id": "yrFqwmob69A",
      "sarlavha": "Commanding An Army Of Shapes [We March As One]",
-     "korishlar": 2067280,
-     "yoshi_kun": 3.6,
-     "tezlik": 2.79,
+     "korishlar": 2216990,
+     "yoshi_kun": 4.6,
+     "tezlik": 3.01,
      "shorts": false
     },
     {
      "id": "ixVHO27p7kc",
      "sarlavha": "I Hosted A Song Battle With My Chat…",
-     "korishlar": 1960824,
-     "yoshi_kun": 10.4,
-     "tezlik": 1.73,
+     "korishlar": 1997608,
+     "yoshi_kun": 11.4,
+     "tezlik": 1.88,
      "shorts": false
     },
     {
      "id": "xuVNjPUnKg4",
      "sarlavha": "House Sitting Went TERRIBLY Wrong... [Fleshbound]",
-     "korishlar": 847122,
-     "yoshi_kun": 1.5,
-     "tezlik": 1.63,
+     "korishlar": 1066180,
+     "yoshi_kun": 2.5,
+     "tezlik": 1.86,
      "shorts": false
     },
     {
      "id": "S8uSxARUZd8",
      "sarlavha": "We Played Beerio Kart... It Got Out Of Hand.",
-     "korishlar": 1654227,
-     "yoshi_kun": 12.4,
-     "tezlik": 1.36,
+     "korishlar": 1693720,
+     "yoshi_kun": 13.4,
+     "tezlik": 1.5,
      "shorts": false
     },
     {
      "id": "TjQUCBf4YeI",
      "sarlavha": "Which Passenger Is The Imposter?? [Metro Anomaly]",
-     "korishlar": 1165319,
-     "yoshi_kun": 8.5,
-     "tezlik": 1.12,
+     "korishlar": 1188753,
+     "yoshi_kun": 9.5,
+     "tezlik": 1.21,
      "shorts": false
     },
     {
      "id": "gyx56EBuBP8",
      "sarlavha": "The Most Disturbed Family Horror Imaginable [Family Manners]",
-     "korishlar": 846896,
-     "yoshi_kun": 4.1,
-     "tezlik": 1.09,
+     "korishlar": 896395,
+     "yoshi_kun": 5.1,
+     "tezlik": 1.17,
      "shorts": false
     },
     {
      "id": "s8p8kppJ9M4",
      "sarlavha": "The TwitchCon Rocket League Event...",
-     "korishlar": 301865,
-     "yoshi_kun": 2.5,
-     "tezlik": 0.47,
+     "korishlar": 319286,
+     "yoshi_kun": 3.5,
+     "tezlik": 0.48,
      "shorts": false
     }
    ]
@@ -240,65 +240,65 @@
     {
      "id": "oWLWIKzHl7o",
      "sarlavha": "I Got Paid To Destroy The Earth With A Giant Laser",
-     "korishlar": 335851,
-     "yoshi_kun": 9,
-     "tezlik": 1.52,
+     "korishlar": 339990,
+     "yoshi_kun": 9.9,
+     "tezlik": 1.54,
      "shorts": false
     },
     {
      "id": "9eBPhnxqXgw",
      "sarlavha": "I kicked a rock 10,000 times and this happened",
-     "korishlar": 169320,
-     "yoshi_kun": 2,
-     "tezlik": 1.41,
+     "korishlar": 186584,
+     "yoshi_kun": 2.9,
+     "tezlik": 1.38,
      "shorts": false
     },
     {
      "id": "hZAbDE_yiw8",
      "sarlavha": "I Had To Destroy Entire Planets",
-     "korishlar": 272424,
-     "yoshi_kun": 7,
-     "tezlik": 1.36,
+     "korishlar": 276686,
+     "yoshi_kun": 7.9,
+     "tezlik": 1.37,
+     "shorts": false
+    },
+    {
+     "id": "W-pMMXQj1nI",
+     "sarlavha": "They Wanted Me To Pave An Entire Planet",
+     "korishlar": 104847,
+     "yoshi_kun": 0.9,
+     "tezlik": 1.22,
      "shorts": false
     },
     {
      "id": "e71wiIYbMvY",
      "sarlavha": "An Entire Planet Of Carrots",
-     "korishlar": 191705,
-     "yoshi_kun": 4,
-     "tezlik": 1.2,
+     "korishlar": 198087,
+     "yoshi_kun": 4.9,
+     "tezlik": 1.19,
      "shorts": false
     },
     {
      "id": "jagxdJmxiPA",
      "sarlavha": "I Destroyed 1,000,000 Zombies And Cleared The Whole Planet",
-     "korishlar": 92790,
-     "yoshi_kun": 1,
-     "tezlik": 1.03,
-     "shorts": false
-    },
-    {
-     "id": "69q128P5tzk",
-     "sarlavha": "I Used Absurd Weapons To Obliterate Animals",
-     "korishlar": 187689,
-     "yoshi_kun": 6,
-     "tezlik": 1,
+     "korishlar": 119488,
+     "yoshi_kun": 1.9,
+     "tezlik": 1.04,
      "shorts": false
     },
     {
      "id": "h_1nwOcCKPg",
      "sarlavha": "I Was Told To Drain The Water",
-     "korishlar": 227455,
-     "yoshi_kun": 10,
-     "tezlik": 0.99,
+     "korishlar": 229602,
+     "yoshi_kun": 10.9,
+     "tezlik": 1,
      "shorts": false
     },
     {
      "id": "nUhDJe7awUI",
      "sarlavha": "This Is Completely Backwards",
-     "korishlar": 241878,
-     "yoshi_kun": 12,
-     "tezlik": 0.98,
+     "korishlar": 244604,
+     "yoshi_kun": 12.9,
+     "tezlik": 1,
      "shorts": false
     }
    ]
@@ -310,48 +310,56 @@
     {
      "id": "YLwbA0yx4o0",
      "sarlavha": "Two Guns And One Terrible Idea (The Worst Gun Ever Produced!)",
-     "korishlar": 892614,
-     "yoshi_kun": 1.1,
-     "tezlik": 2.76,
+     "korishlar": 1083240,
+     "yoshi_kun": 2.1,
+     "tezlik": 2.86,
      "shorts": false
     },
     {
      "id": "QwRpQ_5V3yY",
      "sarlavha": "What Happens If A Bullet Jumps Crimp ???",
-     "korishlar": 1504731,
-     "yoshi_kun": 8.1,
-     "tezlik": 2.11,
+     "korishlar": 1520279,
+     "yoshi_kun": 9.1,
+     "tezlik": 2.23,
      "shorts": false
     },
     {
      "id": "cTCaLk4ttsM",
      "sarlavha": "POV: 50 BMG Can Cannon",
-     "korishlar": 615164,
-     "yoshi_kun": 6.3,
-     "tezlik": 0.95,
+     "korishlar": 624337,
+     "yoshi_kun": 7.3,
+     "tezlik": 1,
      "shorts": true
     },
     {
      "id": "Jzz7HJxR_YU",
      "sarlavha": "577 T-Rex Makes Massive Hole!",
-     "korishlar": 150035,
-     "yoshi_kun": 2.3,
+     "korishlar": 159063,
+     "yoshi_kun": 3.3,
      "tezlik": 0.35,
+     "shorts": true
+    },
+    {
+     "id": "GkjkZ-MuCOs",
+     "sarlavha": "20mm Vulcan Vs Demogorgon",
+     "korishlar": 29532,
+     "yoshi_kun": 0.3,
+     "tezlik": 0.17,
      "shorts": true
     },
     {
      "id": "YbAafZbM-dY",
      "sarlavha": "360 Buckhammer To The Knee!",
-     "korishlar": 111819,
-     "yoshi_kun": 9.1,
-     "tezlik": 0.15,
+     "korishlar": 113205,
+     "yoshi_kun": 10.1,
+     "tezlik": 0.16,
      "shorts": true
     },
     {
      "id": "VheLU29zf5w",
      "sarlavha": "500 Bushwhacker vs Tornado Shelter",
-     "korishlar": 52804,
-     "yoshi_kun": 5.3,
+     "korishlar": 54742,
+     "yoshi_kun": 6.3,
      "tezlik": 0.09,
      "shorts": true
     }
@@ -364,64 +372,64 @@
     {
      "id": "woDwvntfgIw",
      "sarlavha": "31st Dawat చివరి రాత్రి | Thriller Short Film 🔥🔥 Telugu Experiments",
-     "korishlar": 601920,
+     "korishlar": 748126,
+     "yoshi_kun": 2,
+     "tezlik": 2.95,
+     "shorts": false
+    },
+    {
+     "id": "vWBgMiq63h4",
+     "sarlavha": "31st Dawat చివరి రాత్రి [PART-2] | Thriller Short Film 🔥🔥 Telugu Experiments",
+     "korishlar": 440229,
      "yoshi_kun": 1,
-     "tezlik": 3,
+     "tezlik": 2.29,
      "shorts": false
     },
     {
      "id": "8sv8kco9SEg",
      "sarlavha": "Kite Flying Challenge - With Team 🔥🔥 Telugu Experiments",
-     "korishlar": 757037,
-     "yoshi_kun": 9,
-     "tezlik": 1.58,
-     "shorts": false
-    },
-    {
-     "id": "zD8X1IozR-k",
-     "sarlavha": "Making World's Hottest Swimming Pool 🔥🔥 Telugu Experiments",
-     "korishlar": 439844,
-     "yoshi_kun": 3,
-     "tezlik": 1.42,
-     "shorts": false
-    },
-    {
-     "id": "rKfUVPtmsoo",
-     "sarlavha": "New Horse తెచ్చ్చాము - Horse Riding 🔥🔥 Telugu Experiments",
-     "korishlar": 561316,
-     "yoshi_kun": 6,
-     "tezlik": 1.37,
+     "korishlar": 774768,
+     "yoshi_kun": 10,
+     "tezlik": 1.6,
      "shorts": false
     },
     {
      "id": "Md4hBheKSe4",
      "sarlavha": "Unlimited Pani Puri Challenge  - With Team 🔥🔥Telugu Experiments",
-     "korishlar": 628675,
-     "yoshi_kun": 8,
+     "korishlar": 638567,
+     "yoshi_kun": 9,
+     "tezlik": 1.38,
+     "shorts": false
+    },
+    {
+     "id": "rKfUVPtmsoo",
+     "sarlavha": "New Horse తెచ్చ్చాము - Horse Riding 🔥🔥 Telugu Experiments",
+     "korishlar": 572378,
+     "yoshi_kun": 7,
+     "tezlik": 1.37,
+     "shorts": false
+    },
+    {
+     "id": "zD8X1IozR-k",
+     "sarlavha": "Making World's Hottest Swimming Pool 🔥🔥 Telugu Experiments",
+     "korishlar": 457508,
+     "yoshi_kun": 4,
      "tezlik": 1.37,
      "shorts": false
     },
     {
      "id": "-4sc9B0MmOw",
      "sarlavha": "Secret Rooms Challenge [ PART-27] 🔥🔥 Telugu Experiments",
-     "korishlar": 401495,
-     "yoshi_kun": 5,
-     "tezlik": 1.06,
-     "shorts": false
-    },
-    {
-     "id": "-u0UhAchHE8",
-     "sarlavha": "We Made World's Blackest Car - 100% Black 🔥🔥 Telugu Experiments",
-     "korishlar": 275437,
-     "yoshi_kun": 2,
+     "korishlar": 407834,
+     "yoshi_kun": 6,
      "tezlik": 1.04,
      "shorts": false
     },
     {
-     "id": "v3bYlvravJA",
-     "sarlavha": "Camping On Tallest Tower Challenge - Gone Amazing 🔥🔥 Telugu Experiments",
-     "korishlar": 352742,
-     "yoshi_kun": 4,
+     "id": "-tffGp6XLOw",
+     "sarlavha": "Telugu Experiments Rewind 2026 🔥🔥",
+     "korishlar": 145037,
+     "yoshi_kun": 0.5,
      "tezlik": 1.01,
      "shorts": false
     }
@@ -429,13 +437,13 @@
   }
  ],
  "qoidali_xulosa": [
-  "• 한국의 어제와 오늘: Shorts uzun videolardan 37.4× yaxshi ishlayapti — Shorts'ni ko'paytiring; eng kuchlisi «1975년 865만 원이던 압구정 아파트, 지금은? #shorts» (2.2×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
-  "• ActivMusic: eng kuchlisi «Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes» (7.6×) — shu mavzu va sarlavha uslubida davom/seriya qiling; 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
+  "• 한국의 어제와 오늘: Shorts uzun videolardan 37.2× yaxshi ishlayapti — Shorts'ni ko'paytiring; eng kuchlisi «1975년 865만 원이던 압구정 아파트, 지금은? #shorts» (2.6×) — shu mavzu va sarlavha uslubida davom/seriya qiling.",
+  "• ActivMusic: eng kuchlisi «Activ -- Midnight Without You | Deep House Summer Mix | Relaxing Beach Vibes» (7.5×) — shu mavzu va sarlavha uslubida davom/seriya qiling; 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• Vortex World: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
-  "🔑 Raqiblarda ko'tarilayotgan so'zlar: telugu, experiments",
-  "📐 Viral 9 ta videoda: 1 tasida raqam, 1 tasida savol, 0 tasi Shorts; sarlavha o'rtacha 49 belgi",
-  "💡 G'oya: «Krillion But Every Plankton = Punishment» (Joe Bart Games, 5.3×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
-  "💡 G'oya: «31st Dawat చివరి రాత్రి | Thriller Short Film 🔥🔥 Telugu Experiments» (Telugu Experiments, 3.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
+  "🔑 Raqiblarda ko'tarilayotgan so'zlar: telugu, experiments, 31st, dawat, thriller, film",
+  "📐 Viral 10 ta videoda: 2 tasida raqam, 1 tasida savol, 0 tasi Shorts; sarlavha o'rtacha 52 belgi",
+  "💡 G'oya: «Krillion But Every Plankton = Punishment» (Joe Bart Games, 5.8×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "💡 G'oya: «Commanding An Army Of Shapes [We March As One]» (Joe Bart Games, 3.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
