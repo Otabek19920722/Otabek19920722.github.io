@@ -1,7 +1,7 @@
 {
  "izoh": "Kunlik hisobot ma'lumoti (tezlik = video odatdagidan necha marta tez ko'rilyapti)",
  "kun": "2027-01-01",
- "yangilandi": "2027-01-01T01:27:21.283Z",
+ "yangilandi": "2027-01-01T02:06:13.184Z",
  "mening_kanallarim": [
   {
    "nom": "한국의 어제와 오늘",
@@ -15,7 +15,7 @@
      "sarlavha": "대마도가 경상도였던 적이 있다? #shorts",
      "korishlar": 1445,
      "yoshi_kun": 0.7,
-     "tezlik": 11.45,
+     "tezlik": 11.28,
      "shorts": true
     },
     {
@@ -78,8 +78,8 @@
      "id": "yP1m10fhHJ0",
      "sarlavha": "조선소가 아직 모래밭이었을 때 들어온 주문",
      "korishlar": 809,
-     "yoshi_kun": 12,
-     "tezlik": 2.04,
+     "yoshi_kun": 12.1,
+     "tezlik": 2.03,
      "shorts": true
     },
     {
@@ -127,7 +127,7 @@
      "id": "w-5CAYxjP3A",
      "sarlavha": "UNIT-09 | Buried at Area 51 Since 1969 (Sci-Fi Short Film)",
      "korishlar": 16,
-     "yoshi_kun": 28.4,
+     "yoshi_kun": 28.5,
      "tezlik": 1,
      "shorts": false
     }
@@ -155,7 +155,7 @@
     {
      "id": "Cu2Le1GsOzM",
      "sarlavha": "Krillion But Every Plankton = Punishment",
-     "korishlar": 4946154,
+     "korishlar": 4954887,
      "yoshi_kun": 6.5,
      "tezlik": 5.85,
      "shorts": false
@@ -163,7 +163,7 @@
     {
      "id": "yrFqwmob69A",
      "sarlavha": "Commanding An Army Of Shapes [We March As One]",
-     "korishlar": 2216990,
+     "korishlar": 2220112,
      "yoshi_kun": 4.6,
      "tezlik": 3.01,
      "shorts": false
@@ -171,7 +171,7 @@
     {
      "id": "ixVHO27p7kc",
      "sarlavha": "I Hosted A Song Battle With My Chat…",
-     "korishlar": 1997608,
+     "korishlar": 1998751,
      "yoshi_kun": 11.4,
      "tezlik": 1.88,
      "shorts": false
@@ -179,7 +179,7 @@
     {
      "id": "xuVNjPUnKg4",
      "sarlavha": "House Sitting Went TERRIBLY Wrong... [Fleshbound]",
-     "korishlar": 1066180,
+     "korishlar": 1070637,
      "yoshi_kun": 2.5,
      "tezlik": 1.86,
      "shorts": false
@@ -187,7 +187,7 @@
     {
      "id": "S8uSxARUZd8",
      "sarlavha": "We Played Beerio Kart... It Got Out Of Hand.",
-     "korishlar": 1693720,
+     "korishlar": 1695073,
      "yoshi_kun": 13.4,
      "tezlik": 1.5,
      "shorts": false
@@ -195,7 +195,7 @@
     {
      "id": "TjQUCBf4YeI",
      "sarlavha": "Which Passenger Is The Imposter?? [Metro Anomaly]",
-     "korishlar": 1188753,
+     "korishlar": 1189552,
      "yoshi_kun": 9.5,
      "tezlik": 1.21,
      "shorts": false
@@ -203,7 +203,7 @@
     {
      "id": "gyx56EBuBP8",
      "sarlavha": "The Most Disturbed Family Horror Imaginable [Family Manners]",
-     "korishlar": 896395,
+     "korishlar": 897749,
      "yoshi_kun": 5.1,
      "tezlik": 1.17,
      "shorts": false
@@ -211,7 +211,7 @@
     {
      "id": "s8p8kppJ9M4",
      "sarlavha": "The TwitchCon Rocket League Event...",
-     "korishlar": 319286,
+     "korishlar": 319798,
      "yoshi_kun": 3.5,
      "tezlik": 0.48,
      "shorts": false
@@ -240,64 +240,64 @@
     {
      "id": "oWLWIKzHl7o",
      "sarlavha": "I Got Paid To Destroy The Earth With A Giant Laser",
-     "korishlar": 339990,
-     "yoshi_kun": 9.9,
+     "korishlar": 340077,
+     "yoshi_kun": 10,
      "tezlik": 1.54,
      "shorts": false
     },
     {
      "id": "9eBPhnxqXgw",
      "sarlavha": "I kicked a rock 10,000 times and this happened",
-     "korishlar": 186584,
-     "yoshi_kun": 2.9,
-     "tezlik": 1.38,
+     "korishlar": 187042,
+     "yoshi_kun": 3,
+     "tezlik": 1.37,
      "shorts": false
     },
     {
      "id": "hZAbDE_yiw8",
      "sarlavha": "I Had To Destroy Entire Planets",
-     "korishlar": 276686,
-     "yoshi_kun": 7.9,
+     "korishlar": 276769,
+     "yoshi_kun": 8,
      "tezlik": 1.37,
      "shorts": false
     },
     {
      "id": "W-pMMXQj1nI",
      "sarlavha": "They Wanted Me To Pave An Entire Planet",
-     "korishlar": 104847,
-     "yoshi_kun": 0.9,
+     "korishlar": 106106,
+     "yoshi_kun": 1,
      "tezlik": 1.22,
      "shorts": false
     },
     {
      "id": "e71wiIYbMvY",
      "sarlavha": "An Entire Planet Of Carrots",
-     "korishlar": 198087,
-     "yoshi_kun": 4.9,
+     "korishlar": 198251,
+     "yoshi_kun": 5,
      "tezlik": 1.19,
      "shorts": false
     },
     {
      "id": "jagxdJmxiPA",
      "sarlavha": "I Destroyed 1,000,000 Zombies And Cleared The Whole Planet",
-     "korishlar": 119488,
-     "yoshi_kun": 1.9,
+     "korishlar": 120128,
+     "yoshi_kun": 2,
      "tezlik": 1.04,
      "shorts": false
     },
     {
      "id": "h_1nwOcCKPg",
      "sarlavha": "I Was Told To Drain The Water",
-     "korishlar": 229602,
-     "yoshi_kun": 10.9,
+     "korishlar": 229660,
+     "yoshi_kun": 11,
      "tezlik": 1,
      "shorts": false
     },
     {
      "id": "nUhDJe7awUI",
      "sarlavha": "This Is Completely Backwards",
-     "korishlar": 244604,
-     "yoshi_kun": 12.9,
+     "korishlar": 244662,
+     "yoshi_kun": 13,
      "tezlik": 1,
      "shorts": false
     }
@@ -310,7 +310,7 @@
     {
      "id": "YLwbA0yx4o0",
      "sarlavha": "Two Guns And One Terrible Idea (The Worst Gun Ever Produced!)",
-     "korishlar": 1083240,
+     "korishlar": 1088054,
      "yoshi_kun": 2.1,
      "tezlik": 2.86,
      "shorts": false
@@ -318,7 +318,7 @@
     {
      "id": "QwRpQ_5V3yY",
      "sarlavha": "What Happens If A Bullet Jumps Crimp ???",
-     "korishlar": 1520279,
+     "korishlar": 1520784,
      "yoshi_kun": 9.1,
      "tezlik": 2.23,
      "shorts": false
@@ -326,7 +326,7 @@
     {
      "id": "cTCaLk4ttsM",
      "sarlavha": "POV: 50 BMG Can Cannon",
-     "korishlar": 624337,
+     "korishlar": 624483,
      "yoshi_kun": 7.3,
      "tezlik": 1,
      "shorts": true
@@ -334,7 +334,7 @@
     {
      "id": "Jzz7HJxR_YU",
      "sarlavha": "577 T-Rex Makes Massive Hole!",
-     "korishlar": 159063,
+     "korishlar": 159274,
      "yoshi_kun": 3.3,
      "tezlik": 0.35,
      "shorts": true
@@ -342,23 +342,23 @@
     {
      "id": "GkjkZ-MuCOs",
      "sarlavha": "20mm Vulcan Vs Demogorgon",
-     "korishlar": 29532,
+     "korishlar": 32968,
      "yoshi_kun": 0.3,
-     "tezlik": 0.17,
+     "tezlik": 0.18,
      "shorts": true
     },
     {
      "id": "YbAafZbM-dY",
      "sarlavha": "360 Buckhammer To The Knee!",
-     "korishlar": 113205,
-     "yoshi_kun": 10.1,
+     "korishlar": 113264,
+     "yoshi_kun": 10.2,
      "tezlik": 0.16,
      "shorts": true
     },
     {
      "id": "VheLU29zf5w",
      "sarlavha": "500 Bushwhacker vs Tornado Shelter",
-     "korishlar": 54742,
+     "korishlar": 54807,
      "yoshi_kun": 6.3,
      "tezlik": 0.09,
      "shorts": true
@@ -372,23 +372,23 @@
     {
      "id": "woDwvntfgIw",
      "sarlavha": "31st Dawat చివరి రాత్రి | Thriller Short Film 🔥🔥 Telugu Experiments",
-     "korishlar": 748126,
+     "korishlar": 748380,
      "yoshi_kun": 2,
-     "tezlik": 2.95,
+     "tezlik": 2.93,
      "shorts": false
     },
     {
      "id": "vWBgMiq63h4",
      "sarlavha": "31st Dawat చివరి రాత్రి [PART-2] | Thriller Short Film 🔥🔥 Telugu Experiments",
-     "korishlar": 440229,
+     "korishlar": 440365,
      "yoshi_kun": 1,
-     "tezlik": 2.29,
+     "tezlik": 2.26,
      "shorts": false
     },
     {
      "id": "8sv8kco9SEg",
      "sarlavha": "Kite Flying Challenge - With Team 🔥🔥 Telugu Experiments",
-     "korishlar": 774768,
+     "korishlar": 774823,
      "yoshi_kun": 10,
      "tezlik": 1.6,
      "shorts": false
@@ -404,9 +404,9 @@
     {
      "id": "rKfUVPtmsoo",
      "sarlavha": "New Horse తెచ్చ్చాము - Horse Riding 🔥🔥 Telugu Experiments",
-     "korishlar": 572378,
+     "korishlar": 572432,
      "yoshi_kun": 7,
-     "tezlik": 1.37,
+     "tezlik": 1.36,
      "shorts": false
     },
     {
@@ -414,7 +414,7 @@
      "sarlavha": "Making World's Hottest Swimming Pool 🔥🔥 Telugu Experiments",
      "korishlar": 457508,
      "yoshi_kun": 4,
-     "tezlik": 1.37,
+     "tezlik": 1.36,
      "shorts": false
     },
     {
@@ -428,9 +428,9 @@
     {
      "id": "-tffGp6XLOw",
      "sarlavha": "Telugu Experiments Rewind 2026 🔥🔥",
-     "korishlar": 145037,
+     "korishlar": 145631,
      "yoshi_kun": 0.5,
-     "tezlik": 1.01,
+     "tezlik": 0.99,
      "shorts": false
     }
    ]
@@ -442,8 +442,8 @@
   "• Vortex World: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "• HopBeat: 14 kundan beri yangi video yo'q — muntazamlik algoritm uchun muhim.",
   "🔑 Raqiblarda ko'tarilayotgan so'zlar: telugu, experiments, 31st, dawat, thriller, film",
-  "📐 Viral 10 ta videoda: 2 tasida raqam, 1 tasida savol, 0 tasi Shorts; sarlavha o'rtacha 52 belgi",
-  "💡 G'oya: «Krillion But Every Plankton = Punishment» (Joe Bart Games, 5.8×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
+  "📐 Viral 11 ta videoda: 2 tasida raqam, 1 tasida savol, 0 tasi Shorts; sarlavha o'rtacha 51 belgi",
+  "💡 G'oya: «Krillion But Every Plankton = Punishment» (Joe Bart Games, 5.9×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan.",
   "💡 G'oya: «Commanding An Army Of Shapes [We March As One]» (Joe Bart Games, 3.0×) mavzusini o'z burchagingiz bilan qiling — nusxa emas, o'zingizning ma'lumot va hikoyangiz bilan."
  ]
 }
